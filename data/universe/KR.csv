@@ -1,202 +1,201 @@
 ticker,name,market,sector_local,sector,mcap_local,shares,source_index
-005930.KS,삼성전자,KR,Consumer Electronics,Information Technology,1258104368922624.0,5709556199.0,KOSPI200
-000660.KS,SK하이닉스,KR,Semiconductors,Information Technology,888518406569984.0,705173324.0,KOSPI200
-402340.KS,SK스퀘어,KR,Asset Management,Financials,106078150852608.0,131774099.0,KOSPI200
-373220.KS,LG에너지솔루션,KR,Electrical Equipment & Parts,Industrials,75464999698432.0,234000000.0,KOSPI200
-009150.KS,삼성전기,KR,Electronic Components,Information Technology,71089963139072.0,72693696.0,KOSPI200
-207940.KS,삼성바이오로직스,KR,Biotechnology,Health Care,63062375661568.0,48509518.0,KOSPI200
-005380.KS,현대차,KR,Auto Manufacturers,Consumer Discretionary,73570734571520.0,203334618.0,KOSPI200
-032830.KS,삼성생명,KR,Insurance - Life,Financials,49293276741632.0,179574779.0,KOSPI200
-105560.KS,KB금융,KR,Banks - Regional,Financials,52106631315456.0,347146111.0,KOSPI200
-068270.KS,셀트리온,KR,Biotechnology,Health Care,50623290540032.0,227520393.0,KOSPI200
-028260.KS,삼성물산,KR,Engineering & Construction,Industrials,46472389197824.0,162167581.0,KOSPI200
-055550.KS,신한지주,KR,Banks - Regional,Financials,40504775409664.0,462911723.0,KOSPI200
-034730.KS,SK,KR,Conglomerates,Industrials,29983886016512.0,54615456.0,KOSPI200
-006400.KS,삼성SDI,KR,Electrical Equipment & Parts,Industrials,37340126904320.0,77254139.0,KOSPI200
-000270.KS,기아,KR,Auto Manufacturers,Consumer Discretionary,38360349409280.0,388656043.0,KOSPI200
-012450.KS,한화에어로스페이스,KR,Aerospace & Defense,Industrials,35290165018624.0,51219400.0,KOSPI200
-086790.KS,하나금융지주,KR,Banks - Regional,Financials,32346688454656.0,267107251.0,KOSPI200
-034020.KS,두산에너빌리티,KR,Specialty Industrial Machinery,Industrials,30997940797440.0,639132818.0,KOSPI200
-012330.KS,현대모비스,KR,Auto Parts,Consumer Discretionary,30621258743808.0,89274807.0,KOSPI200
-329180.KS,HD현대중공업,KR,Aerospace & Defense,Industrials,27230054907904.0,104932774.0,KOSPI200
-035420.KS,NAVER,KR,Internet Content & Information,Communication Services,25751474667520.0,156448814.0,KOSPI200
-000810.KS,삼성화재,KR,Insurance - Property & Casualty,Financials,24060385820672.0,39828296.0,KOSPI200
-066570.KS,LG전자,KR,Consumer Electronics,Information Technology,27384531124224.0,162296049.0,KOSPI200
-316140.KS,우리금융지주,KR,Banks - Regional,Financials,22944036159488.0,733036291.0,KOSPI200
-138040.KS,메리츠금융지주,KR,Capital Markets,Financials,21148391702528.0,158652611.0,KOSPI200
-011200.KS,HMM,KR,Marine Shipping,Industrials,21647310454784.0,943237970.0,KOSPI200
-010120.KS,LS ELECTRIC,KR,Electrical Equipment & Parts,Industrials,21027964846080.0,148817870.0,KOSPI200
-005490.KS,POSCO홀딩스,KR,Steel,Materials,19737023086592.0,75620779.0,KOSPI200
-298040.KS,효성중공업,KR,Electrical Equipment & Parts,Industrials,18483804897280.0,9311741.0,KOSPI200
-180640.KS,한진칼,KR,Real Estate Services,Real Estate,18101703802880.0,66762276.0,KOSPI200
-033780.KS,KT&G,KR,Tobacco,Consumer Staples,17803492982784.0,103810456.0,KOSPI200
-267260.KS,HD현대일렉트릭,KR,Electrical Equipment & Parts,Industrials,17276497559552.0,35992704.0,KOSPI200
-010130.KS,고려아연,KR,Other Industrial Metals & Mining,Materials,16885595766784.0,20393232.0,KOSPI200
-015760.KS,한국전력,KR,Utilities - Regulated Electric,Utilities,17204600000000.0,,KOSPI200
-009540.KS,HD한국조선해양,KR,Aerospace & Defense,Industrials,16971511889920.0,70714630.0,KOSPI200
-042700.KS,한미반도체,KR,Semiconductor Equipment & Materials,Information Technology,16447510151168.0,94853002.0,KOSPI200
-096770.KS,SK이노베이션,KR,Oil & Gas Refining & Marketing,Energy,16693526003712.0,169049856.0,KOSPI200
-018260.KS,삼성에스디에스,KR,Information Technology Services,Information Technology,16591614902272.0,77350186.0,KOSPI200
-003670.KS,포스코퓨처엠,KR,Electrical Equipment & Parts,Industrials,16517306515456.0,88946185.0,KOSPI200
-051910.KS,LG화학,KR,Chemicals,Materials,17611899273216.0,70592341.0,KOSPI200
-086280.KS,현대글로비스,KR,Integrated Freight & Logistics,Industrials,15337500180480.0,75000000.0,KOSPI200
-024110.KS,기업은행,KR,Banks - Regional,Financials,15111219576832.0,797425867.0,KOSPI200
-042660.KS,한화오션,KR,Aerospace & Defense,Industrials,14743359193088.0,305878830.0,KOSPI200
-017670.KS,SK텔레콤,KR,Telecom Services,Communication Services,14296256872448.0,213058972.0,KOSPI200
-010140.KS,삼성중공업,KR,Aerospace & Defense,Industrials,13777445584896.0,854035571.0,KOSPI200
-003550.KS,LG,KR,Consumer Electronics,Information Technology,14356318257152.0,151192004.0,KOSPI200
-006800.KS,미래에셋증권,KR,Capital Markets,Financials,14697481895936.0,436410071.0,KOSPI200
-035720.KS,카카오,KR,Internet Content & Information,Communication Services,13569515061248.0,437726303.0,KOSPI200
-278470.KS,에이피알,KR,Household & Personal Products,Consumer Staples,12260996022272.0,37438155.0,KOSPI200
-028050.KS,삼성E&A,KR,Engineering & Construction,Industrials,11916799901696.0,196000000.0,KOSPI200
-272210.KS,한화시스템,KR,Aerospace & Defense,Industrials,11724477431808.0,186993261.0,KOSPI200
-010950.KS,S-Oil,KR,Oil & Gas Refining & Marketing,Energy,12014610022400.0,112582792.0,KOSPI200
-003490.KS,대한항공,KR,Airlines,Industrials,11523139305472.0,368220609.0,KOSPI200
-323410.KS,카카오뱅크,KR,Banks - Regional,Financials,11056843849728.0,476588103.0,KOSPI200
-030200.KS,KT,KR,Telecom Services,Communication Services,10321084284928.0,236722129.0,KOSPI200
-307950.KS,현대오토에버,KR,Information Technology Services,Information Technology,10750201430016.0,27423982.0,KOSPI200
-005830.KS,DB손해보험,KR,Insurance - Property & Casualty,Financials,9945528401920.0,60643469.0,KOSPI200
-047810.KS,한국항공우주,KR,Aerospace & Defense,Industrials,10556553560064.0,97475107.0,KOSPI200
-267250.KS,HD현대,KR,Oil & Gas Refining & Marketing,Energy,9165696139264.0,70668430.0,KOSPI200
+005930.KS,삼성전자,KR,Consumer Electronics,Information Technology,1146750362451968.0,5709556199.0,KOSPI200
+000660.KS,SK하이닉스,KR,Semiconductors,Information Technology,792614806749184.0,705173324.0,KOSPI200
+402340.KS,SK스퀘어,KR,Asset Management,Financials,90133479030784.0,131774099.0,KOSPI200
+373220.KS,LG에너지솔루션,KR,Electrical Equipment & Parts,Industrials,85877996912640.0,234000000.0,KOSPI200
+207940.KS,삼성바이오로직스,KR,Biotechnology,Health Care,77178649706496.0,48509518.0,KOSPI200
+005380.KS,현대차,KR,Auto Manufacturers,Consumer Discretionary,83423959973888.0,203334618.0,KOSPI200
+009150.KS,삼성전기,KR,Electronic Components,Information Technology,67085954711552.0,72693696.0,KOSPI200
+068270.KS,셀트리온,KR,Biotechnology,Health Care,52898494939136.0,227520393.0,KOSPI200
+032830.KS,삼성생명,KR,Insurance - Life,Financials,48485193744384.0,179574779.0,KOSPI200
+105560.KS,KB금융,KR,Banks - Regional,Financials,49433605570560.0,347146111.0,KOSPI200
+028260.KS,삼성물산,KR,Engineering & Construction,Industrials,48926916870144.0,162167581.0,KOSPI200
+000270.KS,기아,KR,Auto Manufacturers,Consumer Discretionary,42437468749824.0,390409082.0,KOSPI200
+012330.KS,현대모비스,KR,Auto Parts,Consumer Discretionary,41289596796928.0,89274807.0,KOSPI200
+055550.KS,신한지주,KR,Banks - Regional,Financials,40041862660096.0,462911723.0,KOSPI200
+012450.KS,한화에어로스페이스,KR,Aerospace & Defense,Industrials,38516989886464.0,51219400.0,KOSPI200
+034730.KS,SK,KR,Conglomerates,Industrials,28400037134336.0,54615456.0,KOSPI200
+006400.KS,삼성SDI,KR,Electrical Equipment & Parts,Industrials,37261433372672.0,77254139.0,KOSPI200
+034020.KS,두산에너빌리티,KR,Specialty Industrial Machinery,Industrials,35663609069568.0,639132818.0,KOSPI200
+086790.KS,하나금융지주,KR,Banks - Regional,Financials,30396804759552.0,267107251.0,KOSPI200
+329180.KS,HD현대중공업,KR,Aerospace & Defense,Industrials,29486110212096.0,104932774.0,KOSPI200
+066570.KS,LG전자,KR,Consumer Electronics,Information Technology,30164232699904.0,162296049.0,KOSPI200
+000810.KS,삼성화재,KR,Insurance - Property & Casualty,Financials,25675748605952.0,39828296.0,KOSPI200
+035420.KS,NAVER,KR,Internet Content & Information,Communication Services,24265210462208.0,156448814.0,KOSPI200
+010120.KS,LS ELECTRIC,KR,Electrical Equipment & Parts,Industrials,23304878424064.0,148817870.0,KOSPI200
+138040.KS,메리츠금융지주,KR,Capital Markets,Financials,22041688276992.0,159260753.0,KOSPI200
+011200.KS,HMM,KR,Marine Shipping,Industrials,23297976696832.0,943237970.0,KOSPI200
+018260.KS,삼성에스디에스,KR,Information Technology Services,Information Technology,23050355474432.0,77350186.0,KOSPI200
+005490.KS,POSCO홀딩스,KR,Steel,Materials,22119077380096.0,75620779.0,KOSPI200
+316140.KS,우리금융지주,KR,Banks - Regional,Financials,21991088193536.0,733036291.0,KOSPI200
+298040.KS,효성중공업,KR,Electrical Equipment & Parts,Industrials,20774494666752.0,9311741.0,KOSPI200
+267260.KS,HD현대일렉트릭,KR,Electrical Equipment & Parts,Industrials,20695805329408.0,35992704.0,KOSPI200
+051910.KS,LG화학,KR,Chemicals,Materials,22543230566400.0,70592341.0,KOSPI200
+010130.KS,고려아연,KR,Other Industrial Metals & Mining,Materials,19761041768448.0,20393232.0,KOSPI200
+009540.KS,HD한국조선해양,KR,Aerospace & Defense,Industrials,19340451643392.0,70714630.0,KOSPI200
+015760.KS,한국전력,KR,Utilities - Regulated Electric,Utilities,17461423374336.0,641964077.0,KOSPI200
+086280.KS,현대글로비스,KR,Integrated Freight & Logistics,Industrials,17137500422144.0,75000000.0,KOSPI200
+096770.KS,SK이노베이션,KR,Oil & Gas Refining & Marketing,Energy,16965775130624.0,169049738.0,KOSPI200
+003670.KS,포스코퓨처엠,KR,Electrical Equipment & Parts,Industrials,16526200537088.0,88946185.0,KOSPI200
+033780.KS,KT&G,KR,Tobacco,Consumer Staples,16343354048512.0,101827753.0,KOSPI200
+042660.KS,한화오션,KR,Aerospace & Defense,Industrials,16151314694144.0,305317855.0,KOSPI200
+017670.KS,SK텔레콤,KR,Telecom Services,Communication Services,15872893648896.0,213058972.0,KOSPI200
+003550.KS,LG,KR,Consumer Electronics,Information Technology,16283857846272.0,151192004.0,KOSPI200
+042700.KS,한미반도체,KR,Semiconductor Equipment & Materials,Information Technology,15366186074112.0,94853002.0,KOSPI200
+272210.KS,한화시스템,KR,Aerospace & Defense,Industrials,15202552643584.0,186993261.0,KOSPI200
+006800.KS,미래에셋증권,KR,Capital Markets,Financials,15715677503488.0,434651662.0,KOSPI200
+024110.KS,기업은행,KR,Banks - Regional,Financials,14816172310528.0,797425867.0,KOSPI200
+035720.KS,카카오,KR,Internet Content & Information,Communication Services,13832150843392.0,437726303.0,KOSPI200
+010140.KS,삼성중공업,KR,Aerospace & Defense,Industrials,13589532377088.0,854035571.0,KOSPI200
+028050.KS,삼성E&A,KR,Engineering & Construction,Industrials,13347599679488.0,196000000.0,KOSPI200
+307950.KS,현대오토에버,KR,Information Technology Services,Information Technology,13136087220224.0,27423982.0,KOSPI200
+267250.KS,HD현대,KR,Oil & Gas Refining & Marketing,Energy,11073743749120.0,70668430.0,KOSPI200
+0126Z0.KS,삼성에피스홀딩스,KR,Biotechnology,Health Care,12170099163136.0,24836935.0,KOSPI200
+030200.KS,KT,KR,Telecom Services,Communication Services,11125939765248.0,236722129.0,KOSPI200
+005830.KS,DB손해보험,KR,Insurance - Property & Casualty,Financials,10764215648256.0,60643469.0,KOSPI200
+278470.KS,에이피알,KR,Household & Personal Products,Consumer Staples,11343761506304.0,37438155.0,KOSPI200
+010950.KS,S-Oil,KR,Oil & Gas Refining & Marketing,Energy,11583853953024.0,112582792.0,KOSPI200
+180640.KS,한진칼,KR,Real Estate Services,Real Estate,11157108686848.0,66762276.0,KOSPI200
+003490.KS,대한항공,KR,Airlines,Industrials,11572692910080.0,388542158.0,KOSPI200
+047810.KS,한국항공우주,KR,Aerospace & Defense,Industrials,10848979386368.0,97475107.0,KOSPI200
+323410.KS,카카오뱅크,KR,Banks - Regional,Financials,10508767854592.0,476588103.0,KOSPI200
+064400.KS,LG씨엔에스,KR,Information Technology Services,Information Technology,10328042635264.0,96885948.0,KOSPI200
+047050.KS,포스코인터내셔널,KR,Conglomerates,Industrials,9885779492864.0,170444487.0,KOSPI200
+000720.KS,현대건설,KR,Engineering & Construction,Industrials,10206869192704.0,111355765.0,KOSPI200
 079550.KS,LIG디펜스앤에어로스페이스,KR,Aerospace & Defense,Industrials,9939589267456.0,21845250.0,KOSPI200
-003230.KS,삼양식품,KR,Packaged Foods,Consumer Staples,9800449523712.0,7533013.0,KOSPI200
-259960.KS,크래프톤,KR,Electronic Gaming & Multimedia,Communication Services,9055187763200.0,43639459.0,KOSPI200
-0126Z0.KS,삼성에피스홀딩스,KR,Biotechnology,Health Care,9375942967296.0,24836935.0,KOSPI200
-005940.KS,NH투자증권,KR,Capital Markets,Financials,9781683159040.0,368522434.0,KOSPI200
-000150.KS,두산,KR,Conglomerates,Industrials,10835616333824.0,13604911.0,KOSPI200
-071050.KS,한국금융지주,KR,Capital Markets,Financials,9425237573632.0,52738513.0,KOSPI200
-000720.KS,현대건설,KR,Engineering & Construction,Industrials,8610640822272.0,111355765.0,KOSPI200
-047050.KS,포스코인터내셔널,KR,Conglomerates,Industrials,8232468217856.0,170444487.0,KOSPI200
-443060.KS,HD현대마린솔루션,KR,Aerospace & Defense,Industrials,8370010456064.0,44831335.0,KOSPI200
-090430.KS,아모레퍼시픽,KR,Household & Personal Products,Consumer Staples,9582734737408.0,58383410.0,KOSPI200
-352820.KS,하이브,KR,Entertainment,Communication Services,7860046004224.0,42417947.0,KOSPI200
-016360.KS,삼성증권,KR,Capital Markets,Financials,7456549765120.0,89300000.0,KOSPI200
-064350.KS,현대로템,KR,Railroads,Industrials,7354012663808.0,108948334.0,KOSPI200
-011070.KS,LG이노텍,KR,Electronic Components,Information Technology,7335997603840.0,23664507.0,KOSPI200
-064400.KS,LG씨엔에스,KR,Information Technology Services,Information Technology,7373020725248.0,96885948.0,KOSPI200
-326030.KS,SK바이오팜,KR,Biotechnology,Health Care,7243975622656.0,78313250.0,KOSPI200
-161390.KS,한국타이어앤테크놀로지,KR,Auto Parts,Consumer Discretionary,7038750949376.0,121988753.0,KOSPI200
-078930.KS,GS,KR,Conglomerates,Industrials,7204780376064.0,92895495.0,KOSPI200
-021240.KS,코웨이,KR,"Furnishings, Fixtures & Appliances",Consumer Discretionary,6879646318592.0,70128913.0,KOSPI200
-039490.KS,키움증권,KR,Capital Markets,Financials,6478394032128.0,26228316.0,KOSPI200
-128940.KS,한미약품,KR,Drug Manufacturers - Specialty & Generic,Health Care,6235842674688.0,12700291.0,KOSPI200
-032640.KS,LG유플러스,KR,Telecom Services,Communication Services,5955129966592.0,419375349.0,KOSPI200
-000100.KS,유한양행,KR,Drug Manufacturers - Specialty & Generic,Health Care,6048417054720.0,73615781.0,KOSPI200
-006260.KS,LS,KR,Electrical Equipment & Parts,Industrials,5171419545600.0,27347538.0,KOSPI200
-007660.KS,이수페타시스,KR,Electronic Components,Information Technology,5733259673600.0,73409219.0,KOSPI200
-009830.KS,한화솔루션,KR,Solar,Information Technology,5006242611200.0,222455055.0,KOSPI200
-029780.KS,삼성카드,KR,Credit Services,Financials,4647250558976.0,106710695.0,KOSPI200
-047040.KS,대우건설,KR,Engineering & Construction,Industrials,4733403660288.0,410885720.0,KOSPI200
-377300.KS,카카오페이,KR,Software - Infrastructure,Information Technology,4639765299200.0,135270125.0,KOSPI200
-241560.KS,두산밥캣,KR,Farm & Heavy Construction Machinery,Industrials,4682045980672.0,95747357.0,KOSPI200
-175330.KS,JB금융지주,KR,Banks - Regional,Financials,4438730735616.0,182288731.0,KOSPI200
-271560.KS,오리온,KR,Confectioners,Consumer Staples,4439083057152.0,39528788.0,KOSPI200
-008930.KS,한미사이언스,KR,Medical Distribution,Health Care,4155321090048.0,67786642.0,KOSPI200
-267270.KS,HD건설기계,KR,Farm & Heavy Construction Machinery,Industrials,4132244815872.0,47497068.0,KOSPI200
-000880.KS,한화,KR,Conglomerates,Industrials,5160126906368.0,52433604.0,KOSPI200
-062040.KS,산일전기,KR,Electrical Equipment & Parts,Industrials,3932440756224.0,30555097.0,KOSPI200
-036570.KS,NC,KR,Electronic Gaming & Multimedia,Communication Services,3608249368576.0,19472474.0,KOSPI200
-138930.KS,BNK금융지주,KR,Banks - Regional,Financials,3964369371136.0,306839751.0,KOSPI200
-012750.KS,에스원,KR,Security & Protection Services,Industrials,3502740865024.0,33810239.0,KOSPI200
-001440.KS,대한전선,KR,Electrical Equipment & Parts,Industrials,3789899694080.0,195355650.0,KOSPI200
-001040.KS,CJ,KR,Conglomerates,Industrials,4432789504000.0,27058454.0,KOSPI200
-454910.KS,두산로보틱스,KR,Specialty Industrial Machinery,Industrials,3791968796672.0,64819980.0,KOSPI200
-192820.KS,코스맥스,KR,Household & Personal Products,Consumer Staples,3710031495168.0,11345662.0,KOSPI200
-004020.KS,현대제철,KR,Steel,Materials,3584621281280.0,131545739.0,KOSPI200
-011790.KS,SKC,KR,Specialty Chemicals,Materials,3515365720064.0,48554778.0,KOSPI200
-010060.KS,OCI홀딩스,KR,Asset Management,Financials,3600199450624.0,18596072.0,KOSPI200
-051900.KS,LG생활건강,KR,Household & Personal Products,Consumer Staples,4029828300800.0,14659784.0,KOSPI200
-018880.KS,한온시스템,KR,Auto Parts,Consumer Discretionary,3530304520192.0,1026251342.0,KOSPI200
-022100.KS,포스코DX,KR,Information Technology Services,Information Technology,3408415424512.0,151822519.0,KOSPI200
-034220.KS,LG디스플레이,KR,Consumer Electronics,Information Technology,3414999957504.0,500000000.0,KOSPI200
-036460.KS,한국가스공사,KR,Utilities - Regulated Gas,Utilities,3181189529600.0,87275434.0,KOSPI200
-088350.KS,한화생명,KR,Insurance - Life,Financials,2896609411072.0,751390250.0,KOSPI200
-000990.KS,DB하이텍,KR,Semiconductors,Information Technology,3428388438016.0,45289149.0,KOSPI200
-161890.KS,한국콜마,KR,Household & Personal Products,Consumer Staples,3255140089856.0,23605077.0,KOSPI200
-002380.KS,KCC,KR,Chemicals,Materials,2713688997888.0,7354171.0,KOSPI200
-009420.KS,한올바이오파마,KR,Drug Manufacturers - Specialty & Generic,Health Care,3051491688448.0,50858195.0,KOSPI200
-111770.KS,영원무역,KR,Apparel Manufacturing,Consumer Discretionary,3008999981056.0,42560112.0,KOSPI200
-302440.KS,SK바이오사이언스,KR,Biotechnology,Health Care,3110802292736.0,78456553.0,KOSPI200
-066970.KS,엘앤에프,KR,Electrical Equipment & Parts,Industrials,2950459555840.0,39444649.0,KOSPI200
-001450.KS,현대해상,KR,Insurance - Property & Casualty,Financials,2815451725824.0,79308500.0,KOSPI200
-035250.KS,강원랜드,KR,Resorts & Casinos,Consumer Discretionary,2727146684416.0,198193804.0,KOSPI200
-097950.KS,CJ제일제당,KR,Packaged Foods,Consumer Staples,2980311990272.0,14696879.0,KOSPI200
-028670.KS,팬오션,KR,Marine Shipping,Industrials,2774415704064.0,534569512.0,KOSPI200
-052690.KS,한전기술,KR,Engineering & Construction,Industrials,2651632173056.0,38043505.0,KOSPI200
-457190.KS,이수스페셜티케미컬,KR,,Unclassified,2586735542272.0,30218872.0,KOSPI200
-139130.KS,iM금융지주,KR,Banks - Regional,Financials,2539700879360.0,158929974.0,KOSPI200
-026960.KS,동서,KR,Food Distribution,Consumer Staples,2506368483328.0,98675920.0,KOSPI200
-251270.KS,넷마블,KR,Electronic Gaming & Multimedia,Communication Services,2451627573248.0,80118554.0,KOSPI200
-004170.KS,신세계,KR,Department Stores,Consumer Discretionary,2270829477888.0,8767681.0,KOSPI200
-011780.KS,금호석유화학,KR,Specialty Chemicals,Materials,2425920684032.0,22378826.0,KOSPI200
-017800.KS,현대엘리베이터,KR,Specialty Industrial Machinery,Industrials,2356205584384.0,36249315.0,KOSPI200
-007340.KS,DN오토모티브,KR,Auto Parts,Consumer Discretionary,2023904772096.0,51762270.0,KOSPI200
-282330.KS,BGF리테일,KR,Grocery Stores,Consumer Staples,2276846993408.0,17275015.0,KOSPI200
-383220.KS,F&F,KR,Apparel Manufacturing,Consumer Discretionary,2200168562688.0,37481574.0,KOSPI200
-082740.KS,한화엔진,KR,Specialty Industrial Machinery,Industrials,2183103774720.0,82850238.0,KOSPI200
-004990.KS,롯데지주,KR,Confectioners,Consumer Staples,1715966836736.0,76050761.0,KOSPI200
-023530.KS,롯데쇼핑,KR,Department Stores,Consumer Discretionary,2213591121920.0,28270640.0,KOSPI200
-002790.KS,아모레퍼시픽홀딩스,KR,Household & Personal Products,Consumer Staples,2598455214080.0,76283287.0,KOSPI200
-014680.KS,한솔케미칼,KR,Chemicals,Materials,2156134268928.0,10727036.0,KOSPI200
-450080.KS,에코프로머티,KR,Electrical Equipment & Parts,Industrials,2081927856128.0,70813870.0,KOSPI200
-004370.KS,농심,KR,Packaged Foods,Consumer Staples,2009877708800.0,5834188.0,KOSPI200
-009970.KS,영원무역홀딩스,KR,Apparel Manufacturing,Consumer Discretionary,1907845234688.0,11604898.0,KOSPI200
-030000.KS,제일기획,KR,Advertising Agencies,Communication Services,1964116148224.0,99197787.0,KOSPI200
-011170.KS,롯데케미칼,KR,Chemicals,Materials,1891196600320.0,42167147.0,KOSPI200
-005850.KS,에스엘,KR,Auto Parts,Consumer Discretionary,1860640702464.0,46055462.0,KOSPI200
-000240.KS,한국앤컴퍼니,KR,Auto Parts,Consumer Discretionary,1818588348416.0,94718144.0,KOSPI200
-204320.KS,HL만도,KR,Auto Parts,Consumer Discretionary,1800805548032.0,46957120.0,KOSPI200
-069960.KS,현대백화점,KR,Department Stores,Consumer Discretionary,1772726779904.0,21332452.0,KOSPI200
-375500.KS,DL이앤씨,KR,Engineering & Construction,Industrials,1798514802688.0,37160880.0,KOSPI200
-483650.KS,달바글로벌,KR,Household & Personal Products,Consumer Staples,1725264691200.0,12279464.0,KOSPI200
-112610.KS,씨에스윈드,KR,Specialty Industrial Machinery,Industrials,1718609641472.0,41612824.0,KOSPI200
-081660.KS,미스토홀딩스,KR,Leisure,Consumer Discretionary,1712405217280.0,52287186.0,KOSPI200
-007070.KS,GS리테일,KR,Department Stores,Consumer Discretionary,1738164273152.0,83565590.0,KOSPI200
-139480.KS,이마트,KR,Discount Stores,Consumer Staples,1742841577472.0,27020800.0,KOSPI200
-051600.KS,한전KPS,KR,Engineering & Construction,Industrials,1574999949312.0,45000000.0,KOSPI200
-000120.KS,CJ대한통운,KR,Integrated Freight & Logistics,Industrials,1368235835392.0,19945129.0,KOSPI200
-006280.KS,녹십자,KR,Drug Manufacturers - Specialty & Generic,Health Care,1443760570368.0,11413127.0,KOSPI200
-008770.KS,호텔신라,KR,Specialty Retail,Consumer Discretionary,1419423252480.0,37161352.0,KOSPI200
-073240.KS,금호타이어,KR,Auto Parts,Consumer Discretionary,1416193245184.0,287260287.0,KOSPI200
-103140.KS,풍산,KR,Metal Fabrication,Industrials,1368445288448.0,27314278.0,KOSPI200
-006040.KS,동원산업,KR,Packaged Foods,Consumer Staples,1410299199488.0,44140819.0,KOSPI200
-011210.KS,현대위아,KR,Auto Parts,Consumer Discretionary,1340526297088.0,26597745.0,KOSPI200
-071970.KS,HD현대마린엔진,KR,Specialty Industrial Machinery,Industrials,1304280563712.0,33921473.0,KOSPI200
-001800.KS,오리온홀딩스,KR,Confectioners,Consumer Staples,1299383713792.0,60156652.0,KOSPI200
-001430.KS,세아베스틸지주,KR,Steel,Materials,1267725893632.0,35862119.0,KOSPI200
-192080.KS,더블유게임즈,KR,Electronic Gaming & Multimedia,Communication Services,1077888090112.0,19456465.0,KOSPI200
-007310.KS,오뚜기,KR,Packaged Foods,Consumer Staples,1009442488320.0,3439327.0,KOSPI200
-298020.KS,효성티앤씨,KR,Textile Manufacturing,Consumer Discretionary,1158804144128.0,4291867.0,KOSPI200
-280360.KS,롯데웰푸드,KR,Confectioners,Consumer Staples,1108694925312.0,8841267.0,KOSPI200
-300720.KS,한일시멘트,KR,Building Materials,Materials,1141369995264.0,73541882.0,KOSPI200
-000080.KS,하이트진로,KR,Beverages - Wineries & Distilleries,Consumer Staples,1115126628352.0,68649427.0,KOSPI200
-120110.KS,코오롱인더,KR,Chemicals,Materials,1173943615488.0,29932521.0,KOSPI200
-069620.KS,대웅제약,KR,Drug Manufacturers - Specialty & Generic,Health Care,1070083080192.0,11506270.0,KOSPI200
-093370.KS,후성,KR,Specialty Chemicals,Materials,991039258624.0,107255330.0,KOSPI200
-003090.KS,대웅,KR,Drug Manufacturers - Specialty & Generic,Health Care,723454656512.0,42036875.0,KOSPI200
-003240.KS,태광산업,KR,Chemicals,Materials,749051576320.0,841631.0,KOSPI200
-005300.KS,롯데칠성,KR,Beverages - Non-Alcoholic,Consumer Staples,1055690391552.0,9278884.0,KOSPI200
-361610.KS,SK아이이테크놀로지,KR,Electronic Components,Information Technology,931555115008.0,81787100.0,KOSPI200
-034230.KS,파라다이스,KR,Resorts & Casinos,Consumer Discretionary,854774775808.0,87759214.0,KOSPI200
-137310.KS,에스디바이오센서,KR,Medical Devices,Health Care,834684977152.0,120619215.0,KOSPI200
-185750.KS,종근당,KR,Drug Manufacturers - Specialty & Generic,Health Care,799787319296.0,13176068.0,KOSPI200
-000210.KS,DL,KR,Specialty Chemicals,Materials,896676986880.0,20930727.0,KOSPI200
-004000.KS,롯데정밀화학,KR,Chemicals,Materials,807398998016.0,25470000.0,KOSPI200
-071320.KS,지역난방공사,KR,Utilities - Renewable,Utilities,756091977728.0,11578744.0,KOSPI200
-298050.KS,HS효성첨단소재,KR,Textile Manufacturing,Consumer Discretionary,739191422976.0,4479948.0,KOSPI200
-285130.KS,SK케미칼,KR,Specialty Chemicals,Materials,804266704896.0,17268857.0,KOSPI200
-009240.KS,한샘,KR,"Furnishings, Fixtures & Appliances",Consumer Discretionary,501824126976.0,16426322.0,KOSPI200
-017960.KS,한국카본,KR,Chemicals,Materials,704867270656.0,51676486.0,KOSPI200
-268280.KS,미원에스씨,KR,Chemicals,Materials,632375148544.0,4794353.0,KOSPI200
-0220W0.KS,한화머시너리앤서비스홀딩스,KR,Conglomerates,Industrials,589678837760.0,84481205.0,KOSPI200
-014820.KS,동원시스템즈,KR,Packaging & Containers,Consumer Discretionary,595347243008.0,28991282.0,KOSPI200
-002840.KS,미원상사,KR,Chemicals,Materials,566938697728.0,4460572.0,KOSPI200
-001680.KS,대상,KR,Packaged Foods,Consumer Staples,579533602816.0,34648025.0,KOSPI200
-006650.KS,대한유화,KR,Chemicals,Materials,510763466752.0,6176100.0,KOSPI200
-000670.KS,영풍,KR,Electronic Components,Information Technology,501616803840.0,18407957.0,KOSPI200
-456040.KS,OCI,KR,Specialty Chemicals,Materials,471845011456.0,8852627.0,KOSPI200
-069260.KS,TKG휴켐스,KR,Chemicals,Materials,422463340544.0,38370877.0,KOSPI200
-003030.KS,세아제강지주,KR,Steel,Materials,423655309312.0,4065790.0,KOSPI200
-002030.KS,아세아,KR,Building Materials,Materials,306796298240.0,1637120.0,KOSPI200
-005420.KS,코스모화학,KR,Specialty Chemicals,Materials,330317135872.0,38364359.0,KOSPI200
-008730.KS,율촌화학,KR,Packaging & Containers,Consumer Discretionary,221959995392.0,24800000.0,KOSPI200
+000150.KS,두산,KR,Conglomerates,Industrials,11465989816320.0,13604911.0,KOSPI200
+443060.KS,HD현대마린솔루션,KR,Aerospace & Defense,Industrials,9683568951296.0,44831335.0,KOSPI200
+259960.KS,크래프톤,KR,Electronic Gaming & Multimedia,Communication Services,9142467035136.0,43639459.0,KOSPI200
+005940.KS,NH투자증권,KR,Capital Markets,Financials,9859162439680.0,368522434.0,KOSPI200
+071050.KS,한국금융지주,KR,Capital Markets,Financials,8998941097984.0,52738513.0,KOSPI200
+011070.KS,LG이노텍,KR,Electronic Components,Information Technology,8412732588032.0,23664507.0,KOSPI200
+003230.KS,삼양식품,KR,Packaged Foods,Consumer Staples,8361644392448.0,7533013.0,KOSPI200
+352820.KS,하이브,KR,Entertainment,Communication Services,8131520757760.0,42417947.0,KOSPI200
+064350.KS,현대로템,KR,Railroads,Industrials,8073071558656.0,108948334.0,KOSPI200
+161390.KS,한국타이어앤테크놀로지,KR,Auto Parts,Consumer Discretionary,7868274704384.0,121988753.0,KOSPI200
+090430.KS,아모레퍼시픽,KR,Household & Personal Products,Consumer Staples,9293184106496.0,58383410.0,KOSPI200
+006260.KS,LS,KR,Electrical Equipment & Parts,Industrials,6317281378304.0,27347538.0,KOSPI200
+326030.KS,SK바이오팜,KR,Biotechnology,Health Care,7134337040384.0,78313250.0,KOSPI200
+016360.KS,삼성증권,KR,Capital Markets,Financials,7072560185344.0,89300000.0,KOSPI200
+000500.KS,가온전선,KR,Communication Equipment,Information Technology,6918058803200.0,29755093.0,KOSPI200
+021240.KS,코웨이,KR,"Furnishings, Fixtures & Appliances",Consumer Discretionary,6592117866496.0,70128913.0,KOSPI200
+078930.KS,GS,KR,Conglomerates,Industrials,6712469225472.0,92895495.0,KOSPI200
+032640.KS,LG유플러스,KR,Telecom Services,Communication Services,6273855127552.0,419375349.0,KOSPI200
+009830.KS,한화솔루션,KR,Solar,Information Technology,6142490574848.0,222455055.0,KOSPI200
+039490.KS,키움증권,KR,Capital Markets,Financials,5875143016448.0,26228316.0,KOSPI200
+128940.KS,한미약품,KR,Drug Manufacturers - Specialty & Generic,Health Care,5734181371904.0,12700291.0,KOSPI200
+000100.KS,유한양행,KR,Drug Manufacturers - Specialty & Generic,Health Care,5831601422336.0,73615781.0,KOSPI200
+007660.KS,이수페타시스,KR,Electronic Components,Information Technology,5388236226560.0,73409219.0,KOSPI200
+000880.KS,한화,KR,Conglomerates,Industrials,6547338952704.0,52073299.0,KOSPI200
+029780.KS,삼성카드,KR,Credit Services,Financials,4737955004416.0,106710695.0,KOSPI200
+047040.KS,대우건설,KR,Engineering & Construction,Industrials,4815580561408.0,410885720.0,KOSPI200
+271560.KS,오리온,KR,Confectioners,Consumer Staples,4699972960256.0,39528788.0,KOSPI200
+241560.KS,두산밥캣,KR,Farm & Heavy Construction Machinery,Industrials,4686833254400.0,95747357.0,KOSPI200
+377300.KS,카카오페이,KR,Software - Infrastructure,Information Technology,4546332459008.0,135307514.0,KOSPI200
+010060.KS,OCI홀딩스,KR,Asset Management,Financials,4342182838272.0,18596072.0,KOSPI200
+175330.KS,JB금융지주,KR,Banks - Regional,Financials,4265556312064.0,182288731.0,KOSPI200
+004020.KS,현대제철,KR,Steel,Materials,4281813696512.0,131545739.0,KOSPI200
+062040.KS,산일전기,KR,Electrical Equipment & Parts,Industrials,4317435133952.0,30555097.0,KOSPI200
+267270.KS,HD건설기계,KR,Farm & Heavy Construction Machinery,Industrials,4246237872128.0,47497068.0,KOSPI200
+001440.KS,대한전선,KR,Electrical Equipment & Parts,Industrials,4200146403328.0,195355650.0,KOSPI200
+138930.KS,BNK금융지주,KR,Banks - Regional,Financials,4148473364480.0,306839751.0,KOSPI200
+036570.KS,NC,KR,Electronic Gaming & Multimedia,Communication Services,3707537981440.0,19472364.0,KOSPI200
+008930.KS,한미사이언스,KR,Medical Distribution,Health Care,4073977020416.0,67786642.0,KOSPI200
+018880.KS,한온시스템,KR,Auto Parts,Consumer Discretionary,4002380251136.0,1026251342.0,KOSPI200
+454910.KS,두산로보틱스,KR,Specialty Industrial Machinery,Industrials,3915126669312.0,64819980.0,KOSPI200
+353200.KS,대덕전자,KR,Electronic Components,Information Technology,4007668219904.0,49416925.0,KOSPI200
+001450.KS,현대해상,KR,Insurance - Property & Casualty,Financials,3509400895488.0,79308500.0,KOSPI200
+192820.KS,코스맥스,KR,Household & Personal Products,Consumer Staples,3744068534272.0,11345662.0,KOSPI200
+002380.KS,KCC,KR,Chemicals,Materials,3290991427584.0,7354171.0,KOSPI200
+022100.KS,포스코DX,KR,Information Technology Services,Information Technology,3704469323776.0,151822519.0,KOSPI200
+001040.KS,CJ,KR,Conglomerates,Industrials,4174601519104.0,27058454.0,KOSPI200
+088350.KS,한화생명,KR,Insurance - Life,Financials,3103241797632.0,751390250.0,KOSPI200
+051900.KS,LG생활건강,KR,Household & Personal Products,Consumer Staples,3996316336128.0,14659784.0,KOSPI200
+034220.KS,LG디스플레이,KR,Consumer Electronics,Information Technology,3515000029184.0,500000000.0,KOSPI200
+011790.KS,SKC,KR,Specialty Chemicals,Materials,3408545185792.0,48554778.0,KOSPI200
+012750.KS,에스원,KR,Security & Protection Services,Industrials,3401310273536.0,33810239.0,KOSPI200
+036460.KS,한국가스공사,KR,Utilities - Regulated Gas,Utilities,3141915639808.0,87275434.0,KOSPI200
+009420.KS,한올바이오파마,KR,Drug Manufacturers - Specialty & Generic,Health Care,3178637295616.0,50858195.0,KOSPI200
+000990.KS,DB하이텍,KR,Semiconductors,Information Technology,3396686053376.0,45289149.0,KOSPI200
+052690.KS,한전기술,KR,Engineering & Construction,Industrials,3123371573248.0,38043505.0,KOSPI200
+028670.KS,팬오션,KR,Marine Shipping,Industrials,3137922924544.0,534569512.0,KOSPI200
+302440.KS,SK바이오사이언스,KR,Biotechnology,Health Care,3106879569920.0,78456553.0,KOSPI200
+111770.KS,영원무역,KR,Apparel Manufacturing,Consumer Discretionary,3030280044544.0,42560112.0,KOSPI200
+103590.KS,일진전기,KR,Electrical Equipment & Parts,Industrials,3084719226880.0,47677269.0,KOSPI200
+066970.KS,엘앤에프,KR,Electrical Equipment & Parts,Industrials,2966237478912.0,39444649.0,KOSPI200
+035250.KS,강원랜드,KR,Resorts & Casinos,Consumer Discretionary,2729128755200.0,198193804.0,KOSPI200
+161890.KS,한국콜마,KR,Household & Personal Products,Consumer Staples,2938831896576.0,23605077.0,KOSPI200
+007340.KS,DN오토모티브,KR,Auto Parts,Consumer Discretionary,2564820566016.0,51762270.0,KOSPI200
+011780.KS,금호석유화학,KR,Specialty Chemicals,Materials,2949208342528.0,22378826.0,KOSPI200
+097950.KS,CJ제일제당,KR,Packaged Foods,Consumer Staples,3049211822080.0,14696879.0,KOSPI200
+450080.KS,에코프로머티,KR,Electrical Equipment & Parts,Industrials,2821932711936.0,70813870.0,KOSPI200
+457190.KS,이수스페셜티케미컬,KR,,Unclassified,2758983024640.0,30218872.0,KOSPI200
+004990.KS,롯데지주,KR,Confectioners,Consumer Staples,2076818931712.0,76050761.0,KOSPI200
+251270.KS,넷마블,KR,Electronic Gaming & Multimedia,Communication Services,2627888480256.0,80118554.0,KOSPI200
+004170.KS,신세계,KR,Department Stores,Consumer Discretionary,2551395123200.0,8767681.0,KOSPI200
+011170.KS,롯데케미칼,KR,Chemicals,Materials,2613288108032.0,42149806.0,KOSPI200
+031210.KS,서울보증보험,KR,Insurance - Diversified,Financials,2579908001792.0,69821598.0,KOSPI200
+004800.KS,효성,KR,Conglomerates,Industrials,2541075824640.0,16717604.0,KOSPI200
+017800.KS,현대엘리베이터,KR,Specialty Industrial Machinery,Industrials,2530202353664.0,36249315.0,KOSPI200
+139130.KS,iM금융지주,KR,Banks - Regional,Financials,2566719012864.0,158929974.0,KOSPI200
+082740.KS,한화엔진,KR,Specialty Industrial Machinery,Industrials,2510362247168.0,82850238.0,KOSPI200
+282330.KS,BGF리테일,KR,Grocery Stores,Consumer Staples,2485874851840.0,17275015.0,KOSPI200
+026960.KS,동서,KR,Food Distribution,Consumer Staples,2397824876544.0,98675920.0,KOSPI200
+005850.KS,에스엘,KR,Auto Parts,Consumer Discretionary,2385672929280.0,46055462.0,KOSPI200
+009970.KS,영원무역홀딩스,KR,Apparel Manufacturing,Consumer Discretionary,2149227167744.0,11604898.0,KOSPI200
+005440.KS,현대지에프홀딩스,KR,Food Distribution,Consumer Staples,2238559027200.0,175987338.0,KOSPI200
+004370.KS,농심,KR,Packaged Foods,Consumer Staples,2205659430912.0,6026392.0,KOSPI200
+204320.KS,HL만도,KR,Auto Parts,Consumer Discretionary,2223419686912.0,46957120.0,KOSPI200
+383220.KS,F&F,KR,Apparel Manufacturing,Consumer Discretionary,2207664832512.0,37481574.0,KOSPI200
+023530.KS,롯데쇼핑,KR,Department Stores,Consumer Discretionary,2145741570048.0,28270640.0,KOSPI200
+002790.KS,아모레퍼시픽홀딩스,KR,Household & Personal Products,Consumer Staples,2504210776064.0,76283287.0,KOSPI200
+139480.KS,이마트,KR,Discount Stores,Consumer Staples,2086005768192.0,27020800.0,KOSPI200
+000240.KS,한국앤컴퍼니,KR,Auto Parts,Consumer Discretionary,2026968317952.0,94718144.0,KOSPI200
+014680.KS,한솔케미칼,KR,Chemicals,Materials,1998446788608.0,10727036.0,KOSPI200
+112610.KS,씨에스윈드,KR,Specialty Industrial Machinery,Industrials,1964125323264.0,41612824.0,KOSPI200
+375500.KS,DL이앤씨,KR,Engineering & Construction,Industrials,1986594734080.0,37160880.0,KOSPI200
+336260.KS,두산퓨얼셀,KR,Electrical Equipment & Parts,Industrials,2345741320192.0,65485767.0,KOSPI200
+007070.KS,GS리테일,KR,Department Stores,Consumer Discretionary,1825908195328.0,83565590.0,KOSPI200
+006040.KS,동원산업,KR,Packaged Foods,Consumer Staples,1807566635008.0,44140819.0,KOSPI200
+030000.KS,제일기획,KR,Advertising Agencies,Communication Services,1763736551424.0,99197787.0,KOSPI200
+069960.KS,현대백화점,KR,Department Stores,Consumer Discretionary,1730061795328.0,21332452.0,KOSPI200
+081660.KS,미스토홀딩스,KR,Leisure,Consumer Discretionary,1652275019776.0,52287186.0,KOSPI200
+051600.KS,한전KPS,KR,Engineering & Construction,Industrials,1662750031872.0,45000000.0,KOSPI200
+000120.KS,CJ대한통운,KR,Integrated Freight & Logistics,Industrials,1530780319744.0,21085129.0,KOSPI200
+073240.KS,금호타이어,KR,Auto Parts,Consumer Discretionary,1568441237504.0,287260287.0,KOSPI200
+001800.KS,오리온홀딩스,KR,Confectioners,Consumer Staples,1561065160704.0,60156652.0,KOSPI200
+483650.KS,달바글로벌,KR,Household & Personal Products,Consumer Staples,1510374113280.0,12279464.0,KOSPI200
+103140.KS,풍산,KR,Metal Fabrication,Industrials,1474971041792.0,27314278.0,KOSPI200
+001430.KS,세아베스틸지주,KR,Steel,Materials,1499036647424.0,35862119.0,KOSPI200
+011210.KS,현대위아,KR,Auto Parts,Consumer Discretionary,1465535692800.0,26597745.0,KOSPI200
+006280.KS,녹십자,KR,Drug Manufacturers - Specialty & Generic,Health Care,1451749801984.0,11413127.0,KOSPI200
+008770.KS,호텔신라,KR,Specialty Retail,Consumer Discretionary,1381521424384.0,37161352.0,KOSPI200
+071970.KS,HD현대마린엔진,KR,Specialty Industrial Machinery,Industrials,1328025567232.0,33921473.0,KOSPI200
+280360.KS,롯데웰푸드,KR,Confectioners,Consumer Staples,1213021814784.0,8841267.0,KOSPI200
+007310.KS,오뚜기,KR,Packaged Foods,Consumer Staples,1100584583168.0,3439327.0,KOSPI200
+298020.KS,효성티앤씨,KR,Textile Manufacturing,Consumer Discretionary,1218890170368.0,4291867.0,KOSPI200
+069620.KS,대웅제약,KR,Drug Manufacturers - Specialty & Generic,Health Care,1197802651648.0,11506270.0,KOSPI200
+001740.KS,SK네트웍스,KR,Conglomerates,Industrials,1177445335040.0,193977825.0,KOSPI200
+192080.KS,더블유게임즈,KR,Electronic Gaming & Multimedia,Communication Services,1075942457344.0,19456465.0,KOSPI200
+120110.KS,코오롱인더,KR,Chemicals,Materials,1267139739648.0,29932521.0,KOSPI200
+300720.KS,한일시멘트,KR,Building Materials,Materials,1107540705280.0,73541882.0,KOSPI200
+003240.KS,태광산업,KR,Chemicals,Materials,825640026112.0,841631.0,KOSPI200
+000080.KS,하이트진로,KR,Beverages - Wineries & Distilleries,Consumer Staples,1059998269440.0,68649427.0,KOSPI200
+003090.KS,대웅,KR,Drug Manufacturers - Specialty & Generic,Health Care,762969325568.0,42036875.0,KOSPI200
+005300.KS,롯데칠성,KR,Beverages - Non-Alcoholic,Consumer Staples,1080825872384.0,9278884.0,KOSPI200
+000210.KS,DL,KR,Specialty Chemicals,Materials,1059503538176.0,20930727.0,KOSPI200
+093370.KS,후성,KR,Specialty Chemicals,Materials,968515584000.0,107255330.0,KOSPI200
+006110.KS,삼아알미늄,KR,Aluminum,Materials,957314695168.0,15123455.0,KOSPI200
+185750.KS,종근당,KR,Drug Manufacturers - Specialty & Generic,Health Care,856444436480.0,13176068.0,KOSPI200
+004000.KS,롯데정밀화학,KR,Chemicals,Materials,872347467776.0,25470000.0,KOSPI200
+034230.KS,파라다이스,KR,Resorts & Casinos,Consumer Discretionary,810895147008.0,87759214.0,KOSPI200
+298050.KS,HS효성첨단소재,KR,Textile Manufacturing,Consumer Discretionary,820726464512.0,4479948.0,KOSPI200
+285130.KS,SK케미칼,KR,Specialty Chemicals,Materials,891476312064.0,17268857.0,KOSPI200
+137310.KS,에스디바이오센서,KR,Medical Devices,Health Care,776787722240.0,120619215.0,KOSPI200
+017960.KS,한국카본,KR,Chemicals,Materials,703833767936.0,51676486.0,KOSPI200
+268280.KS,미원에스씨,KR,Chemicals,Materials,644361027584.0,4794353.0,KOSPI200
+014820.KS,동원시스템즈,KR,Packaging & Containers,Consumer Discretionary,659709100032.0,28991282.0,KOSPI200
+002840.KS,미원상사,KR,Chemicals,Materials,636969680896.0,4460572.0,KOSPI200
+002960.KS,한국쉘석유,KR,Oil & Gas Refining & Marketing,Energy,577849982976.0,1300000.0,KOSPI200
+003030.KS,세아제강지주,KR,Steel,Materials,528146137088.0,4065790.0,KOSPI200
+178920.KS,PI첨단소재,KR,Specialty Chemicals,Materials,446368088064.0,29366322.0,KOSPI200

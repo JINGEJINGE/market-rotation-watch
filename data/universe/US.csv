@@ -1,519 +1,519 @@
 ticker,name,market,sector_local,sector,mcap_local,shares,source_index
-MMM,3M,US,Industrials,Industrials,98160533504.0,516729574.0,SP500
-AOS,A. O. Smith,US,Industrials,Industrials,8799217664.0,108468717.0,SP500
-ABT,Abbott Laboratories,US,Health Care,Health Care,181611397120.0,1731941601.0,SP500
-ABBV,AbbVie,US,Health Care,Health Care,506165788672.0,1767616306.0,SP500
-ACN,Accenture,US,Information Technology,Information Technology,134658605056.0,590737475.0,SP500
-ADBE,Adobe Inc.,US,Information Technology,Information Technology,86651486208.0,389200000.0,SP500+NDX
-AMD,Advanced Micro Devices,US,Information Technology,Information Technology,761992183808.0,1655065573.0,SP500+NDX
-AES,AES Corporation,US,Utilities,Utilities,10732012544.0,713564658.0,SP500
-AFL,Aflac,US,Financials,Financials,61699760128.0,494607060.0,SP500
-A,Agilent Technologies,US,Health Care,Health Care,51240222720.0,281849415.0,SP500
-APD,Air Products,US,Materials,Materials,70187393024.0,222693409.0,SP500
-ABNB,Airbnb,US,Consumer Discretionary,Consumer Discretionary,109973684224.0,424579862.0,SP500+NDX
-AKAM,Akamai Technologies,US,Information Technology,Information Technology,14154650624.0,144229175.0,SP500
-ALB,Albemarle Corporation,US,Materials,Materials,9773753344.0,118009849.0,SP500
-ARE,Alexandria Real Estate Equities,US,Real Estate,Real Estate,7588178944.0,174160645.0,SP500
-ALGN,Align Technology,US,Health Care,Health Care,11307533312.0,70487053.0,SP500
-ALLE,Allegion,US,Industrials,Industrials,16121414656.0,84321432.0,SP500
-LNT,Alliant Energy,US,Utilities,Utilities,18702569472.0,259361652.0,SP500
-ALL,Allstate,US,Financials,Financials,65054474240.0,247449496.0,SP500
-GOOGL,Alphabet Inc. (Class A),US,Communication Services,Communication Services,3687954251776.0,5888000000.0,SP500+NDX
-GOOG,Alphabet Inc. (Class C),US,Communication Services,Communication Services,3646892277760.0,5579000000.0,SP500+NDX
-MO,Altria,US,Consumer Staples,Consumer Staples,125456408576.0,1663436915.0,SP500
-AMZN,Amazon,US,Consumer Discretionary,Consumer Discretionary,2791573815296.0,10813138306.0,SP500+NDX
-AMCR,Amcor,US,Materials,Materials,20949321728.0,461845690.0,SP500
-AEE,Ameren,US,Utilities,Utilities,31352094720.0,276937491.0,SP500
-AEP,American Electric Power,US,Utilities,Utilities,69103116288.0,544526330.0,SP500+NDX
-AXP,American Express,US,Financials,Financials,212023508992.0,670552018.0,SP500
-AIG,American International Group,US,Financials,Financials,42128343040.0,518438878.0,SP500
-AMT,American Tower,US,Real Estate,Real Estate,83646717952.0,463763555.0,SP500
-AWK,American Water Works,US,Utilities,Utilities,30027968512.0,199104661.0,SP500
-AMP,Ameriprise Financial,US,Financials,Financials,43784736768.0,86812469.0,SP500
-AME,Ametek,US,Industrials,Industrials,55326408704.0,229317998.0,SP500
-AMGN,Amgen,US,Health Care,Health Care,254615142400.0,540911490.0,SP500+NDX
-APH,Amphenol,US,Information Technology,Information Technology,207331524608.0,2469261188.0,SP500
-ADI,Analog Devices,US,Information Technology,Information Technology,177576656896.0,482676413.0,SP500+NDX
-AON,Aon plc,US,Financials,Financials,72590639104.0,212157176.0,SP500
-APA,APA Corporation,US,Energy,Energy,16039064576.0,335756005.0,SP500
-APO,Apollo Global Management,US,Financials,Financials,73975300096.0,590432584.0,SP500
-AAPL,Apple Inc.,US,Information Technology,Information Technology,5084357328896.0,14532182000.0,SP500+NDX
-AMAT,Applied Materials,US,Information Technology,Information Technology,269180321792.0,793597443.0,SP500+NDX
-APP,AppLovin,US,Communication Services,Communication Services,141926776832.0,301258338.0,SP500+NDX
-APTV,Aptiv,US,Consumer Discretionary,Consumer Discretionary,7751048192.0,202430074.0,SP500
-ACGL,Arch Capital Group,US,Financials,Financials,34634268672.0,325525336.0,SP500
-ADM,Archer Daniels Midland,US,Consumer Staples,Consumer Staples,32376782848.0,475919192.0,SP500
-ARES,Ares Management,US,Financials,Financials,45999177728.0,224138030.0,SP500
-ANET,Arista Networks,US,Information Technology,Information Technology,244809482240.0,1263402335.0,SP500
-AJG,Arthur J. Gallagher & Co.,US,Financials,Financials,73224437760.0,256415000.0,SP500
-AIZ,Assurant,US,Financials,Financials,15729360896.0,49066851.0,SP500
-T,AT&T,US,Communication Services,Communication Services,152715853824.0,6736473433.0,SP500
-ATO,Atmos Energy,US,Utilities,Utilities,29036240896.0,170210681.0,SP500
-ADSK,Autodesk,US,Information Technology,Information Technology,51176316928.0,208000000.0,SP500+NDX
-ADP,Automatic Data Processing,US,Industrials,Industrials,123251785728.0,394759432.0,SP500+NDX
-AZO,AutoZone,US,Consumer Discretionary,Consumer Discretionary,51904249856.0,16094341.0,SP500
-AVY,Avery Dennison,US,Materials,Materials,14136119296.0,75511437.0,SP500
-AXON,Axon Enterprise,US,Industrials,Industrials,28831250432.0,81432712.0,SP500+NDX
-BKR,Baker Hughes,US,Energy,Energy,49028284416.0,993078473.0,SP500+NDX
-BALL,Ball Corporation,US,Materials,Materials,17252122624.0,260291542.0,SP500
-BAC,Bank of America,US,Financials,Financials,337385717760.0,6900209006.0,SP500
-BAX,Baxter International,US,Health Care,Health Care,13215660032.0,517348188.0,SP500
-BDX,Becton Dickinson,US,Health Care,Health Care,58127163392.0,271102845.0,SP500
-BRK-B,Berkshire Hathaway,US,Financials,Financials,1224636891136.0,1403805594.0,SP500
-BBY,Best Buy,US,Consumer Discretionary,Consumer Discretionary,21631313920.0,209727698.0,SP500
-TECH,Bio-Techne,US,Health Care,Health Care,11463695360.0,157090727.0,SP500
-BIIB,Biogen,US,Health Care,Health Care,38226309120.0,147820223.0,SP500
-BLK,BlackRock,US,Financials,Financials,181149483008.0,154423421.0,SP500
-BX,Blackstone Inc.,US,Financials,Financials,150266462208.0,751115317.0,SP500
-XYZ,"Block, Inc.",US,Financials,Financials,48262012928.0,544546000.0,SP500
-BE,Bloom Energy,US,Industrials,Industrials,67137753088.0,295656689.0,SP500
-BNY,BNY Mellon,US,Financials,Financials,101284683776.0,672898490.0,SP500
-BA,Boeing,US,Industrials,Industrials,137272139776.0,792449940.0,SP500
-BKNG,Booking Holdings,US,Consumer Discretionary,Consumer Discretionary,111372984320.0,743701257.0,SP500+NDX
-BSX,Boston Scientific,US,Health Care,Health Care,64421838848.0,1449473222.0,SP500
-BMY,Bristol Myers Squibb,US,Health Care,Health Care,126513381376.0,2044085831.0,SP500
-AVGO,Broadcom,US,Information Technology,Information Technology,1643178885120.0,4773629865.0,SP500+NDX
-BR,Broadridge Financial Solutions,US,Industrials,Industrials,20519733248.0,113106236.0,SP500
-BRO,Brown & Brown,US,Financials,Financials,24916690944.0,331691829.0,SP500
-BF-B,Brown–Forman,US,Consumer Staples,Consumer Staples,12999624704.0,290383416.0,SP500
-BG,Bunge Global,US,Consumer Staples,Consumer Staples,17757794304.0,192142343.0,SP500
-BXP,"BXP, Inc.",US,Real Estate,Real Estate,11345167360.0,159713264.0,SP500
-CHRW,C.H. Robinson,US,Industrials,Industrials,16806319104.0,115941629.0,SP500
-CDNS,Cadence Design Systems,US,Information Technology,Information Technology,85227610112.0,274379000.0,SP500+NDX
-CPT,Camden Property Trust,US,Real Estate,Real Estate,9740281856.0,100069681.0,SP500
-COF,Capital One,US,Financials,Financials,110718197760.0,601533153.0,SP500
-CAH,Cardinal Health,US,Health Care,Health Care,61417631744.0,231136655.0,SP500
-CCL,Carnival Corporation,US,Consumer Discretionary,Consumer Discretionary,40035766272.0,1344610129.0,SP500
-CARR,Carrier Global,US,Industrials,Industrials,43321581568.0,818160206.0,SP500
-CVNA,Carvana,US,Consumer Discretionary,Consumer Discretionary,81519960064.0,722713745.0,SP500
-CASY,Casey's,US,Consumer Staples,Consumer Staples,25889765376.0,36960167.0,SP500
-CAT,Caterpillar Inc.,US,Industrials,Industrials,270351220736.0,457594174.0,SP500
-CBOE,Cboe Global Markets,US,Financials,Financials,37943861248.0,104330235.0,SP500
-CBRE,CBRE Group,US,Real Estate,Real Estate,39699034112.0,288196254.0,SP500
-CDW,CDW Corporation,US,Information Technology,Information Technology,21489668096.0,124809323.0,SP500
-COR,Cencora,US,Health Care,Health Care,65642942464.0,190379777.0,SP500
-CNC,Centene Corporation,US,Health Care,Health Care,31506126848.0,495068000.0,SP500
-CNP,CenterPoint Energy,US,Utilities,Utilities,26763763712.0,662879606.0,SP500
-CF,CF Industries,US,Materials,Materials,17596612608.0,146284911.0,SP500
-CRL,Charles River Laboratories,US,Health Care,Health Care,16762249216.0,47917467.0,SP500
-SCHW,Charles Schwab Corporation,US,Financials,Financials,161209122816.0,1726007705.0,SP500
-CHTR,Charter Communications,US,Communication Services,Communication Services,26544392192.0,114454220.0,SP500
-CVX,Chevron Corporation,US,Energy,Energy,416592658432.0,1951253686.0,SP500
-CMG,Chipotle Mexican Grill,US,Consumer Discretionary,Consumer Discretionary,48151269376.0,1264975000.0,SP500
-CB,Chubb Limited,US,Financials,Financials,142867070976.0,382079222.0,SP500
-CHD,Church & Dwight,US,Consumer Staples,Consumer Staples,25972967424.0,236032052.0,SP500
-CIEN,Ciena,US,Information Technology,Information Technology,41959727104.0,141808525.0,SP500
-CI,Cigna,US,Health Care,Health Care,70754394112.0,263502561.0,SP500
-CINF,Cincinnati Financial,US,Financials,Financials,28881430528.0,153510324.0,SP500
-CTAS,Cintas,US,Industrials,Industrials,89189023744.0,397075093.0,SP500+NDX
-CSCO,Cisco,US,Information Technology,Information Technology,399504441344.0,3942448184.0,SP500+NDX
-C,Citigroup,US,Financials,Financials,198392807424.0,1655204519.0,SP500
-CFG,Citizens Financial Group,US,Financials,Financials,25811935232.0,419195029.0,SP500
-CLX,Clorox,US,Consumer Staples,Consumer Staples,13234141184.0,121147396.0,SP500
-CME,CME Group,US,Financials,Financials,113905303552.0,357930746.0,SP500
-CMS,CMS Energy,US,Utilities,Utilities,22016518144.0,313625618.0,SP500
-KO,Coca-Cola Company (The),US,Consumer Staples,Consumer Staples,404895072256.0,4301902335.0,SP500
-CTSH,Cognizant,US,Information Technology,Information Technology,27832113152.0,447030425.0,SP500
-COHR,Coherent Corp.,US,Information Technology,Information Technology,52586979328.0,196958669.0,SP500
-COIN,Coinbase,US,Financials,Financials,29505236992.0,223729527.0,SP500
-CL,Colgate-Palmolive,US,Consumer Staples,Consumer Staples,76996001792.0,794920513.0,SP500
-CMCSA,Comcast,US,Communication Services,Communication Services,90568409088.0,3541561960.0,SP500+NDX
-FIX,Comfort Systems USA,US,Industrials,Industrials,42126524416.0,34985904.0,SP500
-COP,ConocoPhillips,US,Energy,Energy,166159466496.0,1182335057.0,SP500
-ED,Consolidated Edison,US,Utilities,Utilities,43558440960.0,371184015.0,SP500
-STZ,Constellation Brands,US,Consumer Staples,Consumer Staples,23783618560.0,169198487.0,SP500
-CEG,Constellation Energy,US,Utilities,Utilities,87815987200.0,351608504.0,SP500+NDX
-COO,Cooper Companies (The),US,Health Care,Health Care,11230572544.0,190155294.0,SP500
-CPRT,Copart,US,Industrials,Industrials,28907624448.0,926378016.0,SP500+NDX
-GLW,Corning Inc.,US,Information Technology,Information Technology,100696924160.0,861401106.0,SP500
-CPAY,Corpay,US,Financials,Financials,28926142464.0,63971827.0,SP500
-CSGP,CoStar Group,US,Real Estate,Real Estate,12902958080.0,402337328.0,SP500
-COST,Costco,US,Consumer Staples,Consumer Staples,475238465536.0,443129349.0,SP500+NDX
-CRH,CRH plc,US,Materials,Materials,64324485120.0,665230751.0,SP500
-CRWD,CrowdStrike,US,Information Technology,Information Technology,239191146496.0,1030596521.0,SP500+NDX
-CCI,Crown Castle,US,Real Estate,Real Estate,35202187264.0,425481189.0,SP500
-CSX,CSX Corporation,US,Industrials,Industrials,96142434304.0,1843398210.0,SP500+NDX
-CMI,Cummins,US,Industrials,Industrials,61337833472.0,137000000.0,SP500
-CVS,CVS Health,US,Health Care,Health Care,103599022080.0,1279474188.0,SP500
-DHR,Danaher Corporation,US,Health Care,Health Care,160239697920.0,703530815.0,SP500
-DRI,Darden Restaurants,US,Consumer Discretionary,Consumer Discretionary,27369345024.0,113143224.0,SP500
-DDOG,Datadog,US,Information Technology,Information Technology,65810837504.0,337307033.0,SP500+NDX
-DVA,DaVita,US,Health Care,Health Care,10129101824.0,62900000.0,SP500
-DECK,Deckers Brands,US,Consumer Discretionary,Consumer Discretionary,11021910016.0,133479987.0,SP500
-DE,Deere & Company,US,Industrials,Industrials,178583699456.0,269625412.0,SP500
-DELL,Dell Technologies,US,Information Technology,Information Technology,222629822464.0,315433188.0,SP500
-DAL,Delta Air Lines,US,Industrials,Industrials,54554095616.0,657912380.0,SP500
-DVN,Devon Energy,US,Energy,Energy,51013611520.0,1139714310.0,SP500
-DXCM,Dexcom,US,Health Care,Health Care,31905951744.0,372950922.0,SP500+NDX
-FANG,Diamondback Energy,US,Energy,Energy,52278366208.0,279167841.0,SP500+NDX
-DLR,Digital Realty,US,Real Estate,Real Estate,64924860416.0,378325884.0,SP500
-DG,Dollar General,US,Consumer Staples,Consumer Staples,29745762304.0,220616790.0,SP500
-DLTR,Dollar Tree,US,Consumer Staples,Consumer Staples,26698043392.0,185919516.0,SP500
-D,Dominion Energy,US,Utilities,Utilities,59775311872.0,879566078.0,SP500
-DPZ,Domino's,US,Consumer Discretionary,Consumer Discretionary,11522830336.0,32896056.0,SP500
-DASH,DoorDash,US,Consumer Discretionary,Consumer Discretionary,73847848960.0,411998576.0,SP500+NDX
-DOV,Dover Corporation,US,Industrials,Industrials,27987476480.0,133007687.0,SP500
-DOW,Dow Inc.,US,Materials,Materials,21358135296.0,723881907.0,SP500
-DHI,D. R. Horton,US,Consumer Discretionary,Consumer Discretionary,39960047616.0,267595589.0,SP500
-DTE,DTE Energy,US,Utilities,Utilities,28657811456.0,208163081.0,SP500
-DUK,Duke Energy,US,Utilities,Utilities,101210030080.0,779708297.0,SP500
-DD,DuPont,US,Industrials,Industrials,20885770240.0,132532338.0,SP500
-ETN,Eaton Corporation,US,Industrials,Industrials,135192166400.0,388500000.0,SP500
-EBAY,eBay Inc.,US,Consumer Discretionary,Consumer Discretionary,47359320064.0,439000000.0,SP500
-ECHO,EchoStar,US,Communication Services,Communication Services,27245740032.0,159629687.0,SP500
-ECL,Ecolab,US,Materials,Materials,86187745280.0,280467785.0,SP500
-EIX,Edison International,US,Utilities,Utilities,23902982144.0,384787221.0,SP500
-EW,Edwards Lifesciences,US,Health Care,Health Care,60630876160.0,575000000.0,SP500
-ELV,Elevance Health,US,Health Care,Health Care,81414184960.0,216055891.0,SP500
-EME,Emcor,US,Industrials,Industrials,29363714048.0,43782004.0,SP500
-EMR,Emerson Electric,US,Industrials,Industrials,92559794176.0,548600000.0,SP500
-ETR,Entergy,US,Utilities,Utilities,51963699200.0,477827121.0,SP500
-EOG,EOG Resources,US,Energy,Energy,79692996608.0,518484224.0,SP500
-EQT,EQT Corporation,US,Energy,Energy,32853856256.0,625549428.0,SP500
-EFX,Equifax,US,Industrials,Industrials,20784007168.0,117017174.0,SP500
-EQIX,Equinix,US,Real Estate,Real Estate,99311026176.0,98988318.0,SP500
-ERIE,Erie Indemnity,US,Financials,Financials,14286375936.0,46189068.0,SP500
-ESS,Essex Property Trust,US,Real Estate,Real Estate,18831325184.0,64337514.0,SP500
-EL,Estée Lauder Companies (The),US,Consumer Staples,Consumer Staples,42048450560.0,247823116.0,SP500
-EG,Everest Group,US,Financials,Financials,15763091456.0,37042996.0,SP500
-EVRG,Evergy,US,Utilities,Utilities,20330858496.0,234496657.0,SP500
-P,Everpure,US,Information Technology,Information Technology,36368424960.0,333227251.0,SP500
-ES,Eversource Energy,US,Utilities,Utilities,26860675072.0,376674754.0,SP500
-EXC,Exelon,US,Utilities,Utilities,46984310784.0,1034896686.0,SP500+NDX
-EXE,Expand Energy,US,Energy,Energy,20176433152.0,230957348.0,SP500
-EXPE,Expedia Group,US,Consumer Discretionary,Consumer Discretionary,29605632000.0,113050852.0,SP500
-EXPD,Expeditors International,US,Industrials,Industrials,26193973248.0,129110669.0,SP500
-EXR,Extra Space Storage,US,Real Estate,Real Estate,34221631488.0,208719831.0,SP500
-XOM,ExxonMobil,US,Energy,Energy,661976252416.0,4079222444.0,SP500
-FFIV,"F5, Inc.",US,Information Technology,Information Technology,18744498176.0,56936090.0,SP500
-FDS,FactSet,US,Financials,Financials,11318477824.0,35255660.0,SP500
-FICO,Fair Isaac,US,Information Technology,Information Technology,14871397376.0,21380929.0,SP500
-FAST,Fastenal,US,Industrials,Industrials,61242953728.0,1147301488.0,SP500+NDX
-FRT,Federal Realty Investment Trust,US,Real Estate,Real Estate,9708951552.0,86021559.0,SP500
-FDX,FedEx,US,Industrials,Industrials,75433271296.0,234199353.0,SP500
-FDXF,FedEx Freight,US,Industrials,Industrials,19672514560.0,149521266.0,SP500
-FERG,Ferguson Enterprises,US,Industrials,Industrials,50301194240.0,193648602.0,SP500
-FIS,Fidelity National Information Services,US,Financials,Financials,13770787840.0,515470244.0,SP500
-FITB,Fifth Third Bancorp,US,Financials,Financials,46022680576.0,903645765.0,SP500
-FSLR,First Solar,US,Information Technology,Information Technology,16487071744.0,107481151.0,SP500
-FE,FirstEnergy,US,Utilities,Utilities,27239426048.0,585227789.0,SP500
-FISV,Fiserv,US,Financials,Financials,30896011264.0,532047720.0,SP500
-FLEX,Flex Ltd.,US,Information Technology,Information Technology,29937408000.0,369460804.0,SP500
-F,Ford Motor Company,US,Consumer Discretionary,Consumer Discretionary,48876982272.0,3922365390.0,SP500
-FTNT,Fortinet,US,Information Technology,Information Technology,105915686912.0,734709741.0,SP500+NDX
-FTV,Fortive,US,Industrials,Industrials,20044865536.0,297644456.0,SP500
-FOXA,Fox Corporation (Class A),US,Communication Services,Communication Services,38509690880.0,347657035.0,SP500
-FOX,Fox Corporation (Class B),US,Communication Services,Communication Services,25552730112.0,220248764.0,SP500
-BEN,Franklin Resources,US,Financials,Financials,18027186176.0,512500000.0,SP500
-FCX,Freeport-McMoRan,US,Materials,Materials,75118903296.0,1434936034.0,SP500
-GRMN,Garmin,US,Consumer Discretionary,Consumer Discretionary,56496332800.0,192695298.0,SP500
-IT,Gartner,US,Information Technology,Information Technology,11330672640.0,63081351.0,SP500
-GE,GE Aerospace,US,Industrials,Industrials,346994442240.0,1033351921.0,SP500
-GEHC,GE HealthCare,US,Health Care,Health Care,38056439808.0,452137831.0,SP500+NDX
-GEV,GE Vernova,US,Industrials,Industrials,209996120064.0,264677066.0,SP500
-GEN,Gen Digital,US,Information Technology,Information Technology,18005929984.0,593276080.0,SP500
-GNRC,Generac,US,Industrials,Industrials,13279599616.0,58988982.0,SP500
-GD,General Dynamics,US,Industrials,Industrials,99440975872.0,270223709.0,SP500
-GIS,General Mills,US,Consumer Staples,Consumer Staples,17786368000.0,534687144.0,SP500
-GM,General Motors,US,Consumer Discretionary,Consumer Discretionary,71921025024.0,843549423.0,SP500
-GPC,Genuine Parts Company,US,Consumer Discretionary,Consumer Discretionary,17079366656.0,137864682.0,SP500
-GILD,Gilead Sciences,US,Health Care,Health Care,216941412352.0,1240338614.0,SP500+NDX
-GPN,Global Payments,US,Financials,Financials,25013374976.0,264635810.0,SP500
-GL,Globe Life,US,Financials,Financials,11502371840.0,75439736.0,SP500
-GDDY,GoDaddy,US,Information Technology,Information Technology,12428837888.0,121274701.0,SP500
-GS,Goldman Sachs,US,Financials,Financials,244811743232.0,288434583.0,SP500
-HAL,Halliburton,US,Energy,Energy,27266220032.0,827126342.0,SP500
-HIG,Hartford (The),US,Financials,Financials,36237189120.0,267413397.0,SP500
-HAS,Hasbro,US,Consumer Discretionary,Consumer Discretionary,15651322880.0,139862589.0,SP500
-HCA,HCA Healthcare,US,Health Care,Health Care,98294358016.0,208892500.0,SP500
-DOC,Healthpeak Properties,US,Real Estate,Real Estate,14698250240.0,689543752.0,SP500
-HSIC,Henry Schein,US,Health Care,Health Care,9397986304.0,110538542.0,SP500
-HSY,Hershey Company (The),US,Consumer Staples,Consumer Staples,35014803456.0,146366875.0,SP500
-HPE,Hewlett Packard Enterprise,US,Information Technology,Information Technology,61035950080.0,1316000000.0,SP500
-HLT,Hilton Worldwide,US,Consumer Discretionary,Consumer Discretionary,83087581184.0,222504355.0,SP500
-HD,Home Depot (The),US,Consumer Discretionary,Consumer Discretionary,357560385536.0,997852247.0,SP500
-HONA,Honeywell Aerospace,US,Industrials,Industrials,54003204096.0,317031836.0,SP500+NDX
-HON,Honeywell Technologies,US,Industrials,Industrials,74127015936.0,317358518.0,SP500+NDX
-HRL,Hormel Foods,US,Consumer Staples,Consumer Staples,12143490048.0,550350800.0,SP500
-HST,Host Hotels & Resorts,US,Real Estate,Real Estate,17676394496.0,685156063.0,SP500
-HWM,Howmet Aerospace,US,Industrials,Industrials,89742032896.0,397660490.0,SP500
-HPQ,HP Inc.,US,Information Technology,Information Technology,27491098624.0,901790969.0,SP500
-HUBB,Hubbell Incorporated,US,Industrials,Industrials,23490193408.0,52835035.0,SP500
-HUM,Humana,US,Health Care,Health Care,49403871232.0,120103250.0,SP500
-HBAN,Huntington Bancshares,US,Financials,Financials,29777346560.0,2015387251.0,SP500
-HII,Huntington Ingalls Industries,US,Industrials,Industrials,12061210624.0,39406060.0,SP500
-IBM,IBM,US,Information Technology,Information Technology,232079147008.0,945120805.0,SP500
-IEX,IDEX Corporation,US,Industrials,Industrials,17453119488.0,73452801.0,SP500
-IDXX,Idexx Laboratories,US,Health Care,Health Care,56381026304.0,78786265.0,SP500+NDX
-ITW,Illinois Tool Works,US,Industrials,Industrials,81104994304.0,284200000.0,SP500
-ILMN,"Illumina, Inc.",US,Health Care,Health Care,32387039232.0,151200000.0,SP500
-INCY,Incyte,US,Health Care,Health Care,24259125248.0,203832492.0,SP500
-IR,Ingersoll Rand,US,Industrials,Industrials,33555646464.0,384019778.0,SP500
-PODD,Insulet Corporation,US,Health Care,Health Care,9567653888.0,69371043.0,SP500
-INTC,Intel,US,Information Technology,Information Technology,329685729280.0,5315000000.0,SP500+NDX
-IBKR,Interactive Brokers,US,Financials,Financials,128614449152.0,453103399.0,SP500
-ICE,Intercontinental Exchange,US,Financials,Financials,99834470400.0,558858412.0,SP500
-IFF,International Flavors & Fragrances,US,Materials,Materials,21012836352.0,250391293.0,SP500
-IP,International Paper,US,Materials,Materials,17386852352.0,529602540.0,SP500
-INTU,Intuit,US,Information Technology,Information Technology,71194689536.0,263469358.0,SP500+NDX
-ISRG,Intuitive Surgical,US,Health Care,Health Care,145731092480.0,346643718.0,SP500+NDX
-IVZ,Invesco,US,Financials,Financials,13114400768.0,439528938.0,SP500
-INVH,Invitation Homes,US,Real Estate,Real Estate,15890196480.0,576154556.0,SP500
-IQV,IQVIA,US,Health Care,Health Care,41948192768.0,164800000.0,SP500
-IRM,Iron Mountain,US,Real Estate,Real Estate,31568893952.0,297833786.0,SP500
-JBHT,J.B. Hunt,US,Industrials,Industrials,22381582336.0,93218722.0,SP500
-JBL,Jabil,US,Information Technology,Information Technology,26347563008.0,102974470.0,SP500
-JKHY,Jack Henry & Associates,US,Financials,Financials,12267165696.0,69618713.0,SP500
-J,Jacobs Solutions,US,Industrials,Industrials,17206718464.0,116151741.0,SP500
-JNJ,Johnson & Johnson,US,Health Care,Health Care,646410928128.0,2407310266.0,SP500
-JCI,Johnson Controls,US,Industrials,Industrials,85459435520.0,600199736.0,SP500
-JPM,JPMorgan Chase,US,Financials,Financials,865184382976.0,2655609509.0,SP500
-KDP,Keurig Dr Pepper,US,Consumer Staples,Consumer Staples,49031438336.0,1427615017.0,SP500+NDX
-KEY,KeyCorp,US,Financials,Financials,21147684864.0,1055979769.0,SP500
-KEYS,Keysight Technologies,US,Information Technology,Information Technology,50665877504.0,169900000.0,SP500
-KMB,Kimberly-Clark,US,Consumer Staples,Consumer Staples,65614163968.0,613675314.0,SP500
-KIM,Kimco Realty,US,Real Estate,Real Estate,16638795776.0,664488625.0,SP500
-KMI,Kinder Morgan,US,Energy,Energy,73020055552.0,2227715229.0,SP500
-KKR,KKR & Co.,US,Financials,Financials,89532481536.0,892139534.0,SP500
-KLAC,KLA Corporation,US,Information Technology,Information Technology,197138219008.0,1302962435.0,SP500+NDX
-KHC,Kraft Heinz,US,Consumer Staples,Consumer Staples,29394472960.0,1183828946.0,SP500
-KR,Kroger,US,Consumer Staples,Consumer Staples,38919794688.0,590588700.0,SP500
-LHX,L3Harris,US,Industrials,Industrials,49866362880.0,186200733.0,SP500
-LH,Labcorp,US,Health Care,Health Care,30355808256.0,81200000.0,SP500
-LRCX,Lam Research,US,Information Technology,Information Technology,257129349120.0,1249171000.0,SP500+NDX
-LVS,Las Vegas Sands,US,Consumer Discretionary,Consumer Discretionary,23778600960.0,626990133.0,SP500
-LDOS,Leidos,US,Industrials,Industrials,15769644032.0,121994697.0,SP500
-LEN,Lennar,US,Consumer Discretionary,Consumer Discretionary,19208065024.0,207876222.0,SP500
-LII,Lennox International,US,Industrials,Industrials,11487705088.0,34208431.0,SP500
-LLY,Lilly (Eli),US,Health Care,Health Care,1247497289728.0,890745031.0,SP500
-LIN,Linde plc,US,Materials,Materials,240158195712.0,459083779.0,SP500+NDX
-LYV,Live Nation Entertainment,US,Communication Services,Communication Services,44581998592.0,235696543.0,SP500
-LMT,Lockheed Martin,US,Industrials,Industrials,138964303872.0,231004640.0,SP500
-L,Loews Corporation,US,Financials,Financials,22142652416.0,202225230.0,SP500
-LOW,Lowe's,US,Consumer Discretionary,Consumer Discretionary,133355487232.0,561047916.0,SP500
-LULU,Lululemon Athletica,US,Consumer Discretionary,Consumer Discretionary,11957874688.0,105594064.0,SP500
-LITE,Lumentum,US,Information Technology,Information Technology,52531957760.0,90684914.0,SP500+NDX
-LYB,LyondellBasell,US,Materials,Materials,18492702720.0,323242496.0,SP500
-MTB,M&T Bank,US,Financials,Financials,30172866560.0,143434433.0,SP500
-MPC,Marathon Petroleum,US,Energy,Energy,103178641408.0,272282280.0,SP500
-MAR,Marriott International,US,Consumer Discretionary,Consumer Discretionary,109829496832.0,257504397.0,SP500+NDX
-MRSH,Marsh McLennan,US,Financials,Financials,101108613120.0,475514327.0,SP500
-MLM,Martin Marietta Materials,US,Materials,Materials,38588534784.0,71118485.0,SP500
-MRVL,Marvell Technology,US,Information Technology,Information Technology,137736159232.0,877987882.0,SP500+NDX
-MAS,Masco,US,Industrials,Industrials,16772840448.0,192769103.0,SP500
-MA,Mastercard,US,Financials,Financials,578683076608.0,864657109.0,SP500
-MKC,McCormick & Company,US,Consumer Staples,Consumer Staples,13052317696.0,254541615.0,SP500
-MCD,McDonald's,US,Consumer Discretionary,Consumer Discretionary,191684083712.0,705784744.0,SP500
-MCK,McKesson,US,Health Care,Health Care,121062088704.0,115456664.0,SP500
-MDT,Medtronic,US,Health Care,Health Care,119087734784.0,1279137890.0,SP500
-MRK,Merck & Co.,US,Health Care,Health Care,353343668224.0,2465245688.0,SP500
-META,Meta Platforms,US,Communication Services,Communication Services,1662873239552.0,2214472367.0,SP500+NDX
-MET,MetLife,US,Financials,Financials,63497793536.0,628442143.0,SP500
-MTD,Mettler Toledo,US,Health Care,Health Care,33892253696.0,19890405.0,SP500
-MGM,MGM Resorts,US,Consumer Discretionary,Consumer Discretionary,8708622336.0,253010547.0,SP500
-MCHP,Microchip Technology,US,Information Technology,Information Technology,34623504384.0,544223627.0,SP500+NDX
-MU,Micron Technology,US,Information Technology,Information Technology,818599821312.0,1134934313.0,SP500+NDX
-MSFT,Microsoft,US,Information Technology,Information Technology,3525808488448.0,7426194552.0,SP500+NDX
-MAA,Mid-America Apartment Communities,US,Real Estate,Real Estate,13708277760.0,115993211.0,SP500
-MRNA,Moderna,US,Health Care,Health Care,98944999424.0,404620975.0,SP500+NDX
-MDLZ,Mondelez International,US,Consumer Staples,Consumer Staples,84051664896.0,1265838379.0,SP500+NDX
-MPWR,Monolithic Power Systems,US,Information Technology,Information Technology,68697042944.0,48768000.0,SP500+NDX
-MNST,Monster Beverage,US,Consumer Staples,Consumer Staples,83135537152.0,1957511922.0,SP500+NDX
-MCO,Moody's Corporation,US,Financials,Financials,83203235840.0,172424082.0,SP500
-MS,Morgan Stanley,US,Financials,Financials,274720571392.0,1563043865.0,SP500
-MOS,Mosaic Company (The),US,Materials,Materials,6806317056.0,317903655.0,SP500
-MSI,Motorola Solutions,US,Information Technology,Information Technology,90685661184.0,165333940.0,SP500
-MSCI,MSCI,US,Financials,Financials,46173982720.0,71500000.0,SP500
-NDAQ,"Nasdaq, Inc.",US,Financials,Financials,61750702080.0,554962751.0,SP500
-NTAP,NetApp,US,Information Technology,Information Technology,34483318784.0,196419005.0,SP500
-NFLX,Netflix,US,Communication Services,Communication Services,250588545024.0,4106325903.0,SP500+NDX
-NEM,Newmont,US,Materials,Materials,110705254400.0,1039193185.0,SP500
-NWSA,News Corp (Class A),US,Communication Services,Communication Services,13869615104.0,357601366.0,SP500
-NWS,News Corp (Class B),US,Communication Services,Communication Services,15338888192.0,178629655.0,SP500
-NEE,NextEra Energy,US,Utilities,Utilities,178019336192.0,2097306049.0,SP500
-NKE,"Nike, Inc.",US,Consumer Discretionary,Consumer Discretionary,52510416896.0,1203921077.0,SP500
-NI,NiSource,US,Utilities,Utilities,21441187840.0,479668642.0,SP500
-NDSN,Nordson Corporation,US,Industrials,Industrials,18518368256.0,55699366.0,SP500
-NSC,Norfolk Southern,US,Industrials,Industrials,74499735552.0,224616686.0,SP500
-NTRS,Northern Trust,US,Financials,Financials,30733881344.0,181117806.0,SP500
-NOC,Northrop Grumman,US,Industrials,Industrials,79158337536.0,142064489.0,SP500
-NCLH,Norwegian Cruise Line Holdings,US,Consumer Discretionary,Consumer Discretionary,8673417216.0,459275445.0,SP500
-NRG,NRG Energy,US,Utilities,Utilities,21089286144.0,210021280.0,SP500
-NUE,Nucor,US,Materials,Materials,60161323008.0,224944177.0,SP500
-NVDA,Nvidia,US,Information Technology,Information Technology,3759202369536.0,24147000000.0,SP500+NDX
-NVR,"NVR, Inc.",US,Consumer Discretionary,Consumer Discretionary,15359142912.0,2645788.0,SP500
-NXPI,NXP Semiconductors,US,Information Technology,Information Technology,67254042624.0,252052988.0,SP500+NDX
-ORLY,O'Reilly Automotive,US,Consumer Discretionary,Consumer Discretionary,74630635520.0,802048733.0,SP500+NDX
-OXY,Occidental Petroleum,US,Energy,Energy,56149086208.0,999894745.0,SP500
-OKTA,"Okta, Inc.",US,Information Technology,Information Technology,35914338304.0,167139757.0,SP500
-ODFL,Old Dominion,US,Industrials,Industrials,37745479680.0,206039886.0,SP500+NDX
-OMC,Omnicom Group,US,Communication Services,Communication Services,24751355904.0,272847468.0,SP500
-ON,ON Semiconductor,US,Information Technology,Information Technology,27841624064.0,389284489.0,SP500
-OKE,Oneok,US,Energy,Energy,56784670720.0,630450437.0,SP500
-ORCL,Oracle Corporation,US,Information Technology,Information Technology,339003998208.0,3117708046.0,SP500
-OTIS,Otis Worldwide,US,Industrials,Industrials,30039963648.0,380710513.0,SP500
-PCAR,Paccar,US,Industrials,Industrials,57557565440.0,526505329.0,SP500+NDX
-PKG,Packaging Corporation of America,US,Materials,Materials,22210854912.0,89094661.0,SP500
-PLTR,Palantir Technologies,US,Information Technology,Information Technology,432553033728.0,2306705341.0,SP500+NDX
-PANW,Palo Alto Networks,US,Information Technology,Information Technology,323917348864.0,821000000.0,SP500+NDX
-PH,Parker Hannifin,US,Industrials,Industrials,120651931648.0,126096795.0,SP500
-PAYX,Paychex,US,Industrials,Industrials,40765104128.0,355980473.0,SP500+NDX
-PYPL,PayPal,US,Financials,Financials,49474011136.0,830658298.0,SP500+NDX
-PNR,Pentair,US,Industrials,Industrials,11356237824.0,159654682.0,SP500
-PEP,PepsiCo,US,Consumer Staples,Consumer Staples,191744491520.0,1362741092.0,SP500+NDX
-PFE,Pfizer,US,Health Care,Health Care,161334362112.0,5699853733.0,SP500
-PCG,PG&E Corporation,US,Utilities,Utilities,31406647296.0,2202429703.0,SP500
-PM,Philip Morris International,US,Consumer Staples,Consumer Staples,279989092352.0,1558655629.0,SP500
-PSX,Phillips 66,US,Energy,Energy,97432272896.0,390072362.0,SP500
-PNW,Pinnacle West Capital,US,Utilities,Utilities,12374642688.0,121201207.0,SP500
-PNC,PNC Financial Services,US,Financials,Financials,86967787520.0,396778009.0,SP500
-PPG,PPG Industries,US,Materials,Materials,27451242496.0,220900000.0,SP500
-PPL,PPL Corporation,US,Utilities,Utilities,26391341056.0,752747825.0,SP500
-PFG,Principal Financial Group,US,Financials,Financials,23427248128.0,212376467.0,SP500
-PG,Procter & Gamble,US,Consumer Staples,Consumer Staples,397731594240.0,2317783143.0,SP500
-PGR,Progressive Corporation,US,Financials,Financials,131363192832.0,577700000.0,SP500
-PLD,Prologis,US,Real Estate,Real Estate,123468685312.0,950513000.0,SP500
-PRU,Prudential Financial,US,Financials,Financials,41664208896.0,343000000.0,SP500
-PTC,PTC Inc.,US,Information Technology,Information Technology,21410465792.0,109025686.0,SP500
-PEG,Public Service Enterprise Group,US,Utilities,Utilities,37283966976.0,498515417.0,SP500
-PSA,Public Storage,US,Real Estate,Real Estate,61153861632.0,186843449.0,SP500
-PHM,PulteGroup,US,Consumer Discretionary,Consumer Discretionary,23625693184.0,184086754.0,SP500
-Q,Qnity Electronics,US,Information Technology,Information Technology,25027715072.0,209043355.0,SP500
-QCOM,Qualcomm,US,Information Technology,Information Technology,180091699200.0,1070000000.0,SP500+NDX
-PWR,Quanta Services,US,Industrials,Industrials,96085311488.0,150677145.0,SP500
-DGX,Quest Diagnostics,US,Health Care,Health Care,29197963264.0,110019073.0,SP500
-RL,Ralph Lauren Corporation,US,Consumer Discretionary,Consumer Discretionary,24358473728.0,37220433.0,SP500
-RJF,Raymond James Financial,US,Financials,Financials,31251367936.0,191128182.0,SP500
-RDDT,Reddit,US,Communication Services,Communication Services,18805397504.0,146942127.0,SP500
-O,Realty Income,US,Real Estate,Real Estate,56028631040.0,950997048.0,SP500
-REG,Regency Centers,US,Real Estate,Real Estate,13711885312.0,183125078.0,SP500
-REGN,Regeneron Pharmaceuticals,US,Health Care,Health Care,101137866752.0,101630713.0,SP500+NDX
-RF,Regions Financial Corporation,US,Financials,Financials,23003764736.0,848847340.0,SP500
-RSG,Republic Services,US,Industrials,Industrials,75571961856.0,304639653.0,SP500
-RMD,ResMed,US,Health Care,Health Care,33131773952.0,140657071.0,SP500
-RVTY,Revvity,US,Health Care,Health Care,17193484288.0,111638757.0,SP500
-HOOD,Robinhood Markets,US,Financials,Financials,67352244224.0,793425151.0,SP500
-ROK,Rockwell Automation,US,Industrials,Industrials,44772757504.0,109758673.0,SP500
-ROL,"Rollins, Inc.",US,Industrials,Industrials,17952991232.0,478045280.0,SP500
-ROP,Roper Technologies,US,Information Technology,Information Technology,47595917312.0,99036429.0,SP500+NDX
-ROST,Ross Stores,US,Consumer Discretionary,Consumer Discretionary,68175605760.0,320781076.0,SP500+NDX
-RCL,Royal Caribbean Group,US,Consumer Discretionary,Consumer Discretionary,88567652352.0,267470925.0,SP500
-RTX,RTX Corporation,US,Industrials,Industrials,270589820928.0,1349440548.0,SP500
-SPGI,S&P Global,US,Financials,Financials,134148325376.0,289900000.0,SP500
-CRM,Salesforce,US,Information Technology,Information Technology,159703154688.0,823000000.0,SP500
-SNDK,Sandisk,US,Information Technology,Information Technology,102767067136.0,1138314920.0,SP500+NDX
-SBAC,SBA Communications,US,Real Estate,Real Estate,18200233984.0,104427989.0,SP500
-SLB,Schlumberger,US,Energy,Energy,73587449856.0,1476029613.0,SP500
-STX,Seagate Technology,US,Information Technology,Information Technology,134752370688.0,229561109.0,SP500+NDX
-SRE,Sempra,US,Utilities,Utilities,51888037888.0,654119591.0,SP500
-NOW,ServiceNow,US,Information Technology,Information Technology,92156649472.0,1037917000.0,SP500
-SHW,Sherwin-Williams,US,Materials,Materials,86565838848.0,241588072.0,SP500
-SPG,Simon Property Group,US,Real Estate,Real Estate,87687438336.0,322462211.0,SP500
-SKYD,Skydance,US,Communication Services,Communication Services,33243947008.0,5012722281.0,SP500
-SWKS,Skyworks Solutions,US,Information Technology,Information Technology,19885139968.0,234854620.0,SP500
-SJM,J.M. Smucker Company (The),US,Consumer Staples,Consumer Staples,13682286592.0,106951351.0,SP500
-SW,Smurfit Westrock,US,Materials,Materials,22040623104.0,524526976.0,SP500
-SNA,Snap-on,US,Industrials,Industrials,18583687168.0,51581233.0,SP500
-SOLV,Solventum,US,Health Care,Health Care,14482026496.0,169956897.0,SP500
-SO,Southern Company,US,Utilities,Utilities,109102899200.0,1164261029.0,SP500
-LUV,Southwest Airlines,US,Industrials,Industrials,22379724800.0,489602380.0,SP500
-SWK,Stanley Black & Decker,US,Industrials,Industrials,16573680640.0,148696226.0,SP500
-SBUX,Starbucks,US,Consumer Discretionary,Consumer Discretionary,124681330688.0,1140100000.0,SP500+NDX
-STT,State Street Corporation,US,Financials,Financials,45026197504.0,272078043.0,SP500
-STLD,Steel Dynamics,US,Materials,Materials,32463986688.0,142217487.0,SP500
-STE,Steris,US,Health Care,Health Care,24808902656.0,97107020.0,SP500
-SYK,Stryker Corporation,US,Health Care,Health Care,120009031680.0,380691004.0,SP500
-SMCI,Supermicro,US,Information Technology,Information Technology,16823483392.0,659227367.0,SP500
-SYF,Synchrony Financial,US,Financials,Financials,21175531520.0,311404854.0,SP500
-SNPS,Synopsys,US,Information Technology,Information Technology,82309857280.0,191636646.0,SP500+NDX
-SYY,Sysco,US,Consumer Staples,Consumer Staples,39677022208.0,492270756.0,SP500
-TMUS,T-Mobile US,US,Communication Services,Communication Services,178746949632.0,1059272571.0,SP500+NDX
-TROW,T. Rowe Price,US,Financials,Financials,22536286208.0,213325929.0,SP500
-TTWO,Take-Two Interactive,US,Communication Services,Communication Services,44900347904.0,187213488.0,SP500+NDX
-TPR,"Tapestry, Inc.",US,Consumer Discretionary,Consumer Discretionary,26272290816.0,196516496.0,SP500
-TRGP,Targa Resources,US,Energy,Energy,64886206464.0,214464414.0,SP500
-TGT,Target Corporation,US,Consumer Staples,Consumer Staples,77689675776.0,452742139.0,SP500
-TEL,TE Connectivity,US,Information Technology,Information Technology,62906638336.0,286695097.0,SP500
-TDY,Teledyne Technologies,US,Information Technology,Information Technology,30558971904.0,46036417.0,SP500
-TER,Teradyne,US,Information Technology,Information Technology,38486310912.0,156124751.0,SP500+NDX
-TSLA,"Tesla, Inc.",US,Consumer Discretionary,Consumer Discretionary,1670297157632.0,3952757946.0,SP500+NDX
-TXN,Texas Instruments,US,Information Technology,Information Technology,268680462336.0,913770316.0,SP500+NDX
-TPL,Texas Pacific Land Corporation,US,Energy,Energy,18975969280.0,68974683.0,SP500
-TXT,Textron,US,Industrials,Industrials,14156756992.0,169399979.0,SP500
-TMO,Thermo Fisher Scientific,US,Health Care,Health Care,253973823488.0,370515868.0,SP500
-TJX,TJX Companies,US,Consumer Discretionary,Consumer Discretionary,150267445248.0,1099974061.0,SP500
-TKO,TKO Group Holdings,US,Communication Services,Communication Services,38014926848.0,72440231.0,SP500
-TSCO,Tractor Supply,US,Consumer Discretionary,Consumer Discretionary,19845816320.0,518573690.0,SP500
-TT,Trane Technologies,US,Industrials,Industrials,90346864640.0,218895337.0,SP500
-TDG,TransDigm Group,US,Industrials,Industrials,65001074688.0,54589836.0,SP500
-TRV,Travelers Companies (The),US,Financials,Financials,82066669568.0,204946347.0,SP500
-TRMB,Trimble Inc.,US,Information Technology,Information Technology,12663384064.0,229243001.0,SP500
-TFC,Truist Financial,US,Financials,Financials,56916217856.0,1198488412.0,SP500
-TWLO,Twilio,US,Information Technology,Information Technology,29520158720.0,154734032.0,SP500
-TYL,Tyler Technologies,US,Information Technology,Information Technology,16414321664.0,39759524.0,SP500
-TSN,Tyson Foods,US,Consumer Staples,Consumer Staples,21271293952.0,274521161.0,SP500
-USB,U.S. Bancorp,US,Financials,Financials,91116257280.0,1558208825.0,SP500
-UBER,Uber,US,Industrials,Industrials,134632546304.0,2041898070.0,SP500
-UDR,"UDR, Inc.",US,Real Estate,Real Estate,13067595776.0,316888770.0,SP500
-ULTA,Ulta Beauty,US,Consumer Discretionary,Consumer Discretionary,27675629568.0,42757471.0,SP500
-UNP,Union Pacific Corporation,US,Industrials,Industrials,180111360000.0,594250416.0,SP500
-UAL,United Airlines Holdings,US,Industrials,Industrials,34814054400.0,324894375.0,SP500
-UPS,United Parcel Service,US,Industrials,Industrials,98446893056.0,751657335.0,SP500
-URI,United Rentals,US,Industrials,Industrials,69853675520.0,61916588.0,SP500
-UNH,UnitedHealth Group,US,Health Care,Health Care,314342637568.0,896022611.0,SP500
-UHS,Universal Health Services,US,Health Care,Health Care,10233826304.0,50403612.0,SP500
-VLO,Valero Energy,US,Energy,Energy,97298595840.0,278884400.0,SP500
-VEEV,Veeva Systems,US,Health Care,Health Care,42978705408.0,161908850.0,SP500
-VTR,Ventas,US,Real Estate,Real Estate,45674184704.0,528820000.0,SP500
-VLTO,Veralto,US,Industrials,Industrials,28633595904.0,243141824.0,SP500
-VRSN,Verisign,US,Information Technology,Information Technology,29231435776.0,89700000.0,SP500
-VRSK,Verisk Analytics,US,Industrials,Industrials,25884350464.0,128286417.0,SP500
-VZ,Verizon,US,Communication Services,Communication Services,192910311424.0,4144598336.0,SP500
-VRTX,Vertex Pharmaceuticals,US,Health Care,Health Care,132999528448.0,253537674.0,SP500+NDX
-VRT,Vertiv,US,Industrials,Industrials,77720592384.0,385060421.0,SP500
-VTRS,Viatris,US,Health Care,Health Care,22595477504.0,1146454729.0,SP500
-VICI,Vici Properties,US,Real Estate,Real Estate,26761885696.0,1101085584.0,SP500
-V,Visa Inc.,US,Financials,Financials,796967174144.0,1724473215.0,SP500
-VST,Vistra Corp.,US,Utilities,Utilities,44413190144.0,339394683.0,SP500
-VMRK,Vivmark Residential,US,Real Estate,Real Estate,49556111360.0,774798545.0,SP500
-VMC,Vulcan Materials Company,US,Materials,Materials,37100523520.0,128344422.0,SP500
-VYLR,Vylor,US,Consumer Staples,Consumer Staples,45463355392.0,667303030.0,SP500
-WRB,W. R. Berkley Corporation,US,Financials,Financials,28634576896.0,371515776.0,SP500
-GWW,W. W. Grainger,US,Industrials,Industrials,67674767360.0,46814148.0,SP500
-WAB,Wabtec,US,Industrials,Industrials,50124247040.0,167802384.0,SP500
-WMT,Walmart,US,Consumer Staples,Consumer Staples,1012149911552.0,7958079155.0,SP500+NDX
-DIS,Walt Disney Company (The),US,Communication Services,Communication Services,223794577408.0,1708029668.0,SP500
-WM,Waste Management,US,Industrials,Industrials,96299220992.0,397634916.0,SP500
-WAT,Waters Corporation,US,Health Care,Health Care,94305730560.0,98285634.0,SP500
-WEC,WEC Energy Group,US,Utilities,Utilities,38411497472.0,328992329.0,SP500
-WFC,Wells Fargo,US,Financials,Financials,247022272512.0,3001850317.0,SP500
-WELL,Welltower,US,Real Estate,Real Estate,176906354688.0,733609863.0,SP500
-WST,West Pharmaceutical Services,US,Health Care,Health Care,25475389440.0,69661036.0,SP500
-WDC,Western Digital,US,Information Technology,Information Technology,123710095360.0,374323269.0,SP500+NDX
-WY,Weyerhaeuser,US,Real Estate,Real Estate,14871501824.0,720344000.0,SP500
-WSM,"Williams-Sonoma, Inc.",US,Consumer Discretionary,Consumer Discretionary,23932635136.0,117067205.0,SP500
-WMB,Williams Companies,US,Energy,Energy,87589183488.0,1250202516.0,SP500
-WTW,Willis Towers Watson,US,Financials,Financials,32382191616.0,92216232.0,SP500
-WDAY,"Workday, Inc.",US,Information Technology,Information Technology,40797958144.0,194000000.0,SP500+NDX
-WYNN,Wynn Resorts,US,Consumer Discretionary,Consumer Discretionary,8633820160.0,102551611.0,SP500
-XEL,Xcel Energy,US,Utilities,Utilities,51715821568.0,641874448.0,SP500+NDX
-XYL,Xylem Inc.,US,Industrials,Industrials,22465615872.0,229334592.0,SP500
-YUM,Yum! Brands,US,Consumer Discretionary,Consumer Discretionary,43718115328.0,268258657.0,SP500
-ZBRA,Zebra Technologies,US,Information Technology,Information Technology,15439035392.0,47087454.0,SP500
-ZBH,Zimmer Biomet,US,Health Care,Health Care,20051449856.0,189253888.0,SP500
-ZTS,Zoetis,US,Health Care,Health Care,32269629440.0,406316147.0,SP500
-ALNY,Alnylam Pharmaceuticals,US,,Health Care,21877362688.0,133937576.0,NDX
-ARM,Arm Holdings,US,,Information Technology,193049395200.0,1070000000.0,NDX
-ASML,ASML Holding,US,,Information Technology,515436445696.0,385417742.0,NDX
-ALAB,Astera Labs,US,,Information Technology,39647567872.0,174782075.0,NDX
-CCEP,Coca-Cola Europacific Partners,US,,Consumer Staples,50760417280.0,438459164.0,NDX
-CRWV,CoreWeave,US,,Information Technology,28827498496.0,465847732.0,NDX
-FER,Ferrovial,US,,Industrials,44115492864.0,717967155.0,NDX
-MELI,Mercado Libre,US,,Consumer Discretionary,78612488192.0,50696802.0,NDX
-MSTR,MicroStrategy,US,,Information Technology,36555976704.0,406072729.0,NDX
-NBIS,Nebius Group,US,,Communication Services,30829441024.0,259597352.0,NDX
-PDD,PDD Holdings,US,,Consumer Discretionary,124774940672.0,1423396462.0,NDX
-RKLB,Rocket Lab,US,,Industrials,39072763904.0,632020915.0,NDX
-SHOP,Shopify,US,,Information Technology,182364487680.0,1208456928.0,NDX
-SPCX,SpaceX,US,,Industrials,1865359294464.0,8246541218.0,NDX
-TRI,Thomson Reuters,US,,Industrials,46024663040.0,433458865.0,NDX
+MMM,3M,US,Industrials,Industrials,95951511552.0,516729574.0,SP500
+AOS,A. O. Smith,US,Industrials,Industrials,8043618304.0,108468717.0,SP500
+ABT,Abbott Laboratories,US,Health Care,Health Care,190530895872.0,1731941601.0,SP500
+ABBV,AbbVie,US,Health Care,Health Care,513987444736.0,1767616306.0,SP500
+ACN,Accenture,US,Information Technology,Information Technology,138034282496.0,589789314.0,SP500
+ADBE,Adobe Inc.,US,Information Technology,Information Technology,78696235008.0,389200000.0,SP500+NDX
+AMD,Advanced Micro Devices,US,Information Technology,Information Technology,771872915456.0,1655065573.0,SP500+NDX
+AFL,Aflac,US,Financials,Financials,57715699712.0,494607060.0,SP500
+A,Agilent Technologies,US,Health Care,Health Care,51395239936.0,281849415.0,SP500
+APD,Air Products,US,Materials,Materials,64376434688.0,222694194.0,SP500
+ABNB,Airbnb,US,Consumer Discretionary,Consumer Discretionary,106279788544.0,424579862.0,SP500+NDX
+AKAM,Akamai Technologies,US,Information Technology,Information Technology,17685381120.0,144229175.0,SP500
+ALB,Albemarle Corporation,US,Materials,Materials,9572959232.0,118009849.0,SP500
+ALGN,Align Technology,US,Health Care,Health Care,10053569536.0,70487053.0,SP500
+ALLE,Allegion,US,Industrials,Industrials,15194721280.0,84321432.0,SP500
+LNT,Alliant Energy,US,Utilities,Utilities,18064539648.0,259361652.0,SP500
+ALL,Allstate,US,Financials,Financials,64854040576.0,247449496.0,SP500
+GOOGL,Alphabet Inc. (Class A),US,Communication Services,Communication Services,3457687486464.0,5888000000.0,SP500+NDX
+GOOG,Alphabet Inc. (Class C),US,Communication Services,Communication Services,3413797765120.0,5579000000.0,SP500+NDX
+MO,Altria,US,Consumer Staples,Consumer Staples,127435907072.0,1663436915.0,SP500
+AMZN,Amazon,US,Consumer Discretionary,Consumer Discretionary,2919763279872.0,10813138306.0,SP500+NDX
+AMCR,Amcor,US,Materials,Materials,18520010752.0,461845690.0,SP500
+AEE,Ameren,US,Utilities,Utilities,29718163456.0,276937491.0,SP500
+AEP,American Electric Power,US,Utilities,Utilities,67396022272.0,544526330.0,SP500+NDX
+AXP,American Express,US,Financials,Financials,200354234368.0,670552018.0,SP500
+AIG,American International Group,US,Financials,Financials,39883501568.0,518438878.0,SP500
+AMT,American Tower,US,Real Estate,Real Estate,90823450624.0,463763555.0,SP500
+AWK,American Water Works,US,Utilities,Utilities,30116569088.0,199104661.0,SP500
+AMP,Ameriprise Financial,US,Financials,Financials,40849608704.0,86812469.0,SP500
+AME,Ametek,US,Industrials,Industrials,53935591424.0,229317998.0,SP500
+AMGN,Amgen,US,Health Care,Health Care,254406885376.0,540911490.0,SP500+NDX
+APH,Amphenol,US,Information Technology,Information Technology,187762638848.0,2469261188.0,SP500
+ADI,Analog Devices,US,Information Technology,Information Technology,169187737600.0,482676413.0,SP500+NDX
+AON,Aon plc,US,Financials,Financials,68902289408.0,212157176.0,SP500
+APA,APA Corporation,US,Energy,Energy,14316635136.0,335756005.0,SP500
+APO,Apollo Global Management,US,Financials,Financials,66571272192.0,590432584.0,SP500
+AAPL,Apple Inc.,US,Information Technology,Information Technology,4902140510208.0,14532182000.0,SP500+NDX
+AMAT,Applied Materials,US,Information Technology,Information Technology,225307377664.0,787127571.0,SP500+NDX
+APP,AppLovin,US,Communication Services,Communication Services,163421306880.0,301258338.0,SP500+NDX
+APTV,Aptiv,US,Consumer Discretionary,Consumer Discretionary,7396795392.0,202430074.0,SP500
+ACGL,Arch Capital Group,US,Financials,Financials,33581195264.0,325525336.0,SP500
+ADM,Archer Daniels Midland,US,Consumer Staples,Consumer Staples,29911521280.0,475919192.0,SP500
+ARES,Ares Management,US,Financials,Financials,41912795136.0,224138030.0,SP500
+ANET,Arista Networks,US,Information Technology,Information Technology,288081018880.0,1263402335.0,SP500
+AJG,Arthur J. Gallagher & Co.,US,Financials,Financials,72511602688.0,256415000.0,SP500
+AIZ,Assurant,US,Financials,Financials,14892280832.0,49066851.0,SP500
+T,AT&T,US,Communication Services,Communication Services,163494215680.0,6736473433.0,SP500
+ATO,Atmos Energy,US,Utilities,Utilities,27846469632.0,170210681.0,SP500
+ADSK,Autodesk,US,Information Technology,Information Technology,45437599744.0,208000000.0,SP500+NDX
+ADP,Automatic Data Processing,US,Industrials,Industrials,125438754816.0,394759432.0,SP500+NDX
+AZO,AutoZone,US,Consumer Discretionary,Consumer Discretionary,48033107968.0,15891531.0,SP500
+AVY,Avery Dennison,US,Materials,Materials,13084621824.0,75511437.0,SP500
+AXON,Axon Enterprise,US,Industrials,Industrials,34452549632.0,81432712.0,SP500+NDX
+BKR,Baker Hughes,US,Energy,Energy,47498944512.0,993078473.0,SP500+NDX
+BALL,Ball Corporation,US,Materials,Materials,16663863296.0,260291542.0,SP500
+BAC,Bank of America,US,Financials,Financials,320790724608.0,6900209006.0,SP500
+BAX,Baxter International,US,Health Care,Health Care,13182031872.0,517348188.0,SP500
+BDX,Becton Dickinson,US,Health Care,Health Care,57363263488.0,271606360.0,SP500
+BRK-B,Berkshire Hathaway,US,Financials,Financials,1247114035200.0,1403805594.0,SP500
+BBY,Best Buy,US,Consumer Discretionary,Consumer Discretionary,19498344448.0,208672334.0,SP500
+BIIB,Biogen,US,Health Care,Health Care,44743704576.0,147820223.0,SP500
+BLK,BlackRock,US,Financials,Financials,170574561280.0,154423421.0,SP500
+BX,Blackstone Inc.,US,Financials,Financials,137558589440.0,751115317.0,SP500
+XYZ,"Block, Inc.",US,Financials,Financials,43332136960.0,544546000.0,SP500
+BE,Bloom Energy,US,Industrials,Industrials,60769275904.0,295656689.0,SP500
+BNY,BNY Mellon,US,Financials,Financials,93317562368.0,672898490.0,SP500
+BA,Boeing,US,Industrials,Industrials,125983686656.0,792449940.0,SP500
+BKNG,Booking Holdings,US,Consumer Discretionary,Consumer Discretionary,108082102272.0,743701257.0,SP500+NDX
+BSX,Boston Scientific,US,Health Care,Health Care,66530824192.0,1449473222.0,SP500
+BMY,Bristol Myers Squibb,US,Health Care,Health Care,113037950976.0,2044085831.0,SP500
+AVGO,Broadcom,US,Information Technology,Information Technology,1850681327616.0,4783976303.0,SP500+NDX
+BR,Broadridge Financial Solutions,US,Industrials,Industrials,22192576512.0,113106236.0,SP500
+BRO,Brown & Brown,US,Financials,Financials,24183652352.0,331691829.0,SP500
+BF-B,Brown–Forman,US,Consumer Staples,Consumer Staples,12380156928.0,290383416.0,SP500
+BG,Bunge Global,US,Consumer Staples,Consumer Staples,17515696128.0,192142343.0,SP500
+BXP,"BXP, Inc.",US,Real Estate,Real Estate,10977562624.0,159713264.0,SP500
+CHRW,C.H. Robinson,US,Industrials,Industrials,17425098752.0,115989468.0,SP500
+CDNS,Cadence Design Systems,US,Information Technology,Information Technology,73585704960.0,274379000.0,SP500+NDX
+CPT,Camden Property Trust,US,Real Estate,Real Estate,9789816832.0,100069681.0,SP500
+COF,Capital One,US,Financials,Financials,100022935552.0,601533153.0,SP500
+CAH,Cardinal Health,US,Health Care,Health Care,64940154880.0,231136655.0,SP500
+CCL,Carnival Corporation,US,Consumer Discretionary,Consumer Discretionary,38741700608.0,1335000000.0,SP500
+CARR,Carrier Global,US,Industrials,Industrials,38788972544.0,818160206.0,SP500
+CVNA,Carvana,US,Consumer Discretionary,Consumer Discretionary,85381373952.0,722713745.0,SP500
+CASY,Casey's,US,Consumer Staples,Consumer Staples,28279142400.0,36889050.0,SP500
+CAT,Caterpillar Inc.,US,Industrials,Industrials,259794518016.0,457594174.0,SP500
+CBOE,Cboe Global Markets,US,Financials,Financials,40153575424.0,104330235.0,SP500
+CBRE,CBRE Group,US,Real Estate,Real Estate,39108231168.0,288196254.0,SP500
+CDW,CDW Corporation,US,Information Technology,Information Technology,23334350848.0,124809323.0,SP500
+COR,Cencora,US,Health Care,Health Care,69267775488.0,190379777.0,SP500
+CNC,Centene Corporation,US,Health Care,Health Care,31852673024.0,495068000.0,SP500
+CNP,CenterPoint Energy,US,Utilities,Utilities,26230147072.0,662879606.0,SP500
+CF,CF Industries,US,Materials,Materials,16095728640.0,146284911.0,SP500
+CRL,Charles River Laboratories,US,Health Care,Health Care,17182724096.0,47917467.0,SP500
+SCHW,Charles Schwab Corporation,US,Financials,Financials,159224201216.0,1726007705.0,SP500
+CHTR,Charter Communications,US,Communication Services,Communication Services,31810299904.0,114454220.0,SP500
+LNG,Cheniere Energy,US,Energy,Energy,63666696192.0,204203914.0,SP500
+CVX,Chevron Corporation,US,Energy,Energy,421217107968.0,1951253686.0,SP500
+CMG,Chipotle Mexican Grill,US,Consumer Discretionary,Consumer Discretionary,46424584192.0,1264975000.0,SP500
+CB,Chubb Limited,US,Financials,Financials,138977492992.0,382079222.0,SP500
+CHD,Church & Dwight,US,Consumer Staples,Consumer Staples,25326239744.0,236032052.0,SP500
+CIEN,Ciena,US,Information Technology,Information Technology,36061483008.0,141751120.0,SP500
+CI,Cigna,US,Health Care,Health Care,69598928896.0,263502561.0,SP500
+CINF,Cincinnati Financial,US,Financials,Financials,27498303488.0,153510324.0,SP500
+CTAS,Cintas,US,Industrials,Industrials,89631342592.0,397214000.0,SP500+NDX
+CSCO,Cisco,US,Information Technology,Information Technology,529510203392.0,3942448184.0,SP500+NDX
+C,Citigroup,US,Financials,Financials,181575925760.0,1655204519.0,SP500
+CFG,Citizens Financial Group,US,Financials,Financials,22925776896.0,419195029.0,SP500
+CLX,Clorox,US,Consumer Staples,Consumer Staples,12306152448.0,121147396.0,SP500
+CME,CME Group,US,Financials,Financials,115898990592.0,357930746.0,SP500
+CMS,CMS Energy,US,Utilities,Utilities,21765619712.0,313625618.0,SP500
+KO,Coca-Cola Company (The),US,Consumer Staples,Consumer Staples,401109352448.0,4301902335.0,SP500
+CTSH,Cognizant,US,Information Technology,Information Technology,27519193088.0,447030425.0,SP500
+COHR,Coherent Corp.,US,Information Technology,Information Technology,47163723776.0,196958669.0,SP500
+COIN,Coinbase,US,Financials,Financials,25009553408.0,223729527.0,SP500
+CL,Colgate-Palmolive,US,Consumer Staples,Consumer Staples,74770219008.0,794920513.0,SP500
+CMCSA,Comcast,US,Communication Services,Communication Services,96853696512.0,3541561960.0,SP500+NDX
+FIX,Comfort Systems USA,US,Industrials,Industrials,40361840640.0,34985904.0,SP500
+COP,ConocoPhillips,US,Energy,Energy,164841160704.0,1182335057.0,SP500
+ED,Consolidated Edison,US,Utilities,Utilities,42983108608.0,371184015.0,SP500
+STZ,Constellation Brands,US,Consumer Staples,Consumer Staples,21545627648.0,169198487.0,SP500
+CEG,Constellation Energy,US,Utilities,Utilities,93949796352.0,351608504.0,SP500+NDX
+COO,Cooper Companies (The),US,Health Care,Health Care,10881748992.0,187228995.0,SP500
+CPRT,Copart,US,Industrials,Industrials,29595865088.0,872262440.0,SP500+NDX
+GLW,Corning Inc.,US,Information Technology,Information Technology,88241930240.0,861401106.0,SP500
+CPAY,Corpay,US,Financials,Financials,29546668032.0,63971827.0,SP500
+CSGP,CoStar Group,US,Real Estate,Real Estate,12436247552.0,402337328.0,SP500
+COST,Costco,US,Consumer Staples,Consumer Staples,466569887744.0,443773236.0,SP500+NDX
+CRH,CRH plc,US,Materials,Materials,56724221952.0,665230751.0,SP500
+CRWD,CrowdStrike,US,Information Technology,Information Technology,277817917440.0,1030596521.0,SP500+NDX
+CCI,Crown Castle,US,Real Estate,Real Estate,37804003328.0,425481189.0,SP500
+CSX,CSX Corporation,US,Industrials,Industrials,90603028480.0,1843398210.0,SP500+NDX
+CMI,Cummins,US,Industrials,Industrials,60717031424.0,137000000.0,SP500
+CVS,CVS Health,US,Health Care,Health Care,101884526592.0,1279474188.0,SP500
+DHR,Danaher Corporation,US,Health Care,Health Care,166265438208.0,703530815.0,SP500
+DRI,Darden Restaurants,US,Consumer Discretionary,Consumer Discretionary,27696328704.0,113143224.0,SP500
+DDOG,Datadog,US,Information Technology,Information Technology,72472068096.0,337307033.0,SP500+NDX
+DVA,DaVita,US,Health Care,Health Care,10125641728.0,62900000.0,SP500
+DECK,Deckers Brands,US,Consumer Discretionary,Consumer Discretionary,9682637824.0,133479987.0,SP500
+DE,Deere & Company,US,Industrials,Industrials,165950980096.0,269615382.0,SP500
+DELL,Dell Technologies,US,Information Technology,Information Technology,222975098880.0,305575956.0,SP500
+DAL,Delta Air Lines,US,Industrials,Industrials,53758021632.0,657912380.0,SP500
+DVN,Devon Energy,US,Energy,Energy,50170224640.0,1139714310.0,SP500
+DXCM,Dexcom,US,Health Care,Health Care,30544680960.0,372950922.0,SP500
+FANG,Diamondback Energy,US,Energy,Energy,51409375232.0,294727841.0,SP500+NDX
+DLR,Digital Realty,US,Real Estate,Real Estate,64497520640.0,378325884.0,SP500
+DG,Dollar General,US,Consumer Staples,Consumer Staples,30749143040.0,218388799.0,SP500
+DLTR,Dollar Tree,US,Consumer Staples,Consumer Staples,27411974144.0,185919516.0,SP500
+D,Dominion Energy,US,Utilities,Utilities,57743515648.0,879566078.0,SP500
+DPZ,Domino's,US,Consumer Discretionary,Consumer Discretionary,12438327296.0,32896056.0,SP500
+DASH,DoorDash,US,Consumer Discretionary,Consumer Discretionary,75546058752.0,411999036.0,SP500+NDX
+DOV,Dover Corporation,US,Industrials,Industrials,25443039232.0,133007687.0,SP500
+DOW,Dow Inc.,US,Materials,Materials,19103244288.0,723881907.0,SP500
+DHI,D. R. Horton,US,Consumer Discretionary,Consumer Discretionary,33370566656.0,267306686.0,SP500
+DTE,DTE Energy,US,Utilities,Utilities,27935485952.0,208163081.0,SP500
+DUK,Duke Energy,US,Utilities,Utilities,99085328384.0,779708297.0,SP500
+DD,DuPont,US,Industrials,Industrials,19916959744.0,132532338.0,SP500
+ETN,Eaton Corporation,US,Industrials,Industrials,126064361472.0,388500000.0,SP500
+EBAY,eBay Inc.,US,Consumer Discretionary,Consumer Discretionary,41946451968.0,439000000.0,SP500
+ECHO,EchoStar,US,Communication Services,Communication Services,28777738240.0,159629687.0,SP500
+ECL,Ecolab,US,Materials,Materials,84016922624.0,280467785.0,SP500
+EIX,Edison International,US,Utilities,Utilities,24626382848.0,384787221.0,SP500
+EW,Edwards Lifesciences,US,Health Care,Health Care,59587248128.0,575000000.0,SP500
+ELV,Elevance Health,US,Health Care,Health Care,84492976128.0,216055891.0,SP500
+EME,Emcor,US,Industrials,Industrials,29435955200.0,43782004.0,SP500
+EMR,Emerson Electric,US,Industrials,Industrials,87543939072.0,549036956.0,SP500
+ETR,Entergy,US,Utilities,Utilities,49956827136.0,477827121.0,SP500
+EOG,EOG Resources,US,Energy,Energy,77357842432.0,518484224.0,SP500
+EQT,EQT Corporation,US,Energy,Energy,29388312576.0,625549428.0,SP500
+EFX,Equifax,US,Industrials,Industrials,19846113280.0,117017174.0,SP500
+EQIX,Equinix,US,Real Estate,Real Estate,103860518912.0,98988318.0,SP500
+ERIE,Erie Indemnity,US,Financials,Financials,13145149440.0,46189068.0,SP500
+ESS,Essex Property Trust,US,Real Estate,Real Estate,18747834368.0,64337514.0,SP500
+EL,Estée Lauder Companies (The),US,Consumer Staples,Consumer Staples,36519288832.0,247823116.0,SP500
+EG,Everest Group,US,Financials,Financials,14996115456.0,37042996.0,SP500
+EVRG,Evergy,US,Utilities,Utilities,19362387968.0,234496657.0,SP500
+P,Everpure,US,Information Technology,Information Technology,45514354688.0,334615174.0,SP500
+ES,Eversource Energy,US,Utilities,Utilities,25888856064.0,376674754.0,SP500
+EXC,Exelon,US,Utilities,Utilities,44676489216.0,1034896686.0,SP500+NDX
+EXE,Expand Energy,US,Energy,Energy,19097864192.0,230957348.0,SP500
+EXPE,Expedia Group,US,Consumer Discretionary,Consumer Discretionary,26682775552.0,113050852.0,SP500
+EXPD,Expeditors International,US,Industrials,Industrials,26277894144.0,129110669.0,SP500
+EXR,Extra Space Storage,US,Real Estate,Real Estate,33708974080.0,208719831.0,SP500
+XOM,ExxonMobil,US,Energy,Energy,667891073024.0,4079222444.0,SP500
+FFIV,"F5, Inc.",US,Information Technology,Information Technology,26548158464.0,56936090.0,SP500
+FDS,FactSet,US,Financials,Financials,10933485568.0,35255660.0,SP500
+FICO,Fair Isaac,US,Information Technology,Information Technology,12814017536.0,21380929.0,SP500
+FAST,Fastenal,US,Industrials,Industrials,58317336576.0,1147301488.0,SP500+NDX
+FRT,Federal Realty Investment Trust,US,Real Estate,Real Estate,9317754880.0,86021559.0,SP500
+FDX,FedEx,US,Industrials,Industrials,72231772160.0,234199353.0,SP500
+FDXF,FedEx Freight,US,Industrials,Industrials,17906667520.0,149521266.0,SP500
+FERG,Ferguson Enterprises,US,Industrials,Industrials,45542277120.0,193648602.0,SP500
+FIS,Fidelity National Information Services,US,Financials,Financials,12360976384.0,515470244.0,SP500
+FITB,Fifth Third Bancorp,US,Financials,Financials,41350828032.0,903645765.0,SP500
+FSLR,First Solar,US,Information Technology,Information Technology,15805104128.0,107481151.0,SP500
+FE,FirstEnergy,US,Utilities,Utilities,26288431104.0,585227789.0,SP500
+FISV,Fiserv,US,Financials,Financials,25532971008.0,532047720.0,SP500
+FLEX,Flex Ltd.,US,Information Technology,Information Technology,31760695296.0,369460804.0,SP500
+F,Ford Motor Company,US,Consumer Discretionary,Consumer Discretionary,49475964928.0,3922365390.0,SP500
+FTNT,Fortinet,US,Information Technology,Information Technology,156985425920.0,734709741.0,SP500+NDX
+FTV,Fortive,US,Industrials,Industrials,18840893440.0,297644456.0,SP500
+FOXA,Fox Corporation (Class A),US,Communication Services,Communication Services,41769472000.0,347657035.0,SP500
+FOX,Fox Corporation (Class B),US,Communication Services,Communication Services,27653300224.0,220248764.0,SP500
+BEN,Franklin Resources,US,Financials,Financials,15513375744.0,512500000.0,SP500
+FCX,Freeport-McMoRan,US,Materials,Materials,80786898944.0,1434936034.0,SP500
+GRMN,Garmin,US,Consumer Discretionary,Consumer Discretionary,55016435712.0,192695298.0,SP500
+IT,Gartner,US,Information Technology,Information Technology,11091594240.0,63081351.0,SP500
+GE,GE Aerospace,US,Industrials,Industrials,352331661312.0,1033351921.0,SP500
+GEHC,GE HealthCare,US,Health Care,Health Care,35750539264.0,452137831.0,SP500+NDX
+GEV,GE Vernova,US,Industrials,Industrials,210862931968.0,264677066.0,SP500
+GEN,Gen Digital,US,Information Technology,Information Technology,20521420800.0,593276080.0,SP500
+GNRC,Generac,US,Industrials,Industrials,13897214976.0,58988982.0,SP500
+GD,General Dynamics,US,Industrials,Industrials,102903889920.0,270223709.0,SP500
+GIS,General Mills,US,Consumer Staples,Consumer Staples,16121587712.0,534890109.0,SP500
+GM,General Motors,US,Consumer Discretionary,Consumer Discretionary,76180946944.0,843549423.0,SP500+NDX
+GPC,Genuine Parts Company,US,Consumer Discretionary,Consumer Discretionary,16073643008.0,137864682.0,SP500
+GILD,Gilead Sciences,US,Health Care,Health Care,203217059840.0,1240338614.0,SP500+NDX
+GPN,Global Payments,US,Financials,Financials,22890997760.0,264635810.0,SP500
+GL,Globe Life,US,Financials,Financials,10628704256.0,75439736.0,SP500
+GDDY,GoDaddy,US,Information Technology,Information Technology,12116198400.0,113809861.0,SP500
+GS,Goldman Sachs,US,Financials,Financials,229888147456.0,288434583.0,SP500
+HAL,Halliburton,US,Energy,Energy,25740171264.0,827126342.0,SP500
+HIG,Hartford (The),US,Financials,Financials,34269024256.0,267413397.0,SP500
+HAS,Hasbro,US,Consumer Discretionary,Consumer Discretionary,14766692352.0,139862589.0,SP500
+HCA,HCA Healthcare,US,Health Care,Health Care,106276151296.0,208892500.0,SP500
+DOC,Healthpeak Properties,US,Real Estate,Real Estate,14578456576.0,689543752.0,SP500
+HSIC,Henry Schein,US,Health Care,Health Care,9257603072.0,110538542.0,SP500
+HSY,Hershey Company (The),US,Consumer Staples,Consumer Staples,35448922112.0,146366875.0,SP500
+HPE,Hewlett Packard Enterprise,US,Information Technology,Information Technology,63958052864.0,1313576841.0,SP500
+HLT,Hilton Worldwide,US,Consumer Discretionary,Consumer Discretionary,77947723776.0,222504355.0,SP500+NDX
+HD,Home Depot (The),US,Consumer Discretionary,Consumer Discretionary,319173001216.0,997852247.0,SP500
+HONA,Honeywell Aerospace,US,Industrials,Industrials,52880912384.0,317031836.0,SP500+NDX
+HON,Honeywell Technologies,US,Industrials,Industrials,72126070784.0,317358518.0,SP500+NDX
+HRL,Hormel Foods,US,Consumer Staples,Consumer Staples,10259084288.0,550380112.0,SP500
+HST,Host Hotels & Resorts,US,Real Estate,Real Estate,16308122624.0,685156063.0,SP500
+HWM,Howmet Aerospace,US,Industrials,Industrials,95215828992.0,397660490.0,SP500
+HPQ,HP Inc.,US,Information Technology,Information Technology,28195446784.0,885813597.0,SP500
+HUBB,Hubbell Incorporated,US,Industrials,Industrials,22645096448.0,52835035.0,SP500
+HUM,Humana,US,Health Care,Health Care,52797386752.0,120103250.0,SP500
+HBAN,Huntington Bancshares,US,Financials,Financials,26643421184.0,2015387251.0,SP500
+HII,Huntington Ingalls Industries,US,Industrials,Industrials,12596541440.0,39406060.0,SP500
+IBM,IBM,US,Information Technology,Information Technology,263896645632.0,945120805.0,SP500
+IEX,IDEX Corporation,US,Industrials,Industrials,16576093184.0,73452801.0,SP500
+IDXX,Idexx Laboratories,US,Health Care,Health Care,56869502976.0,78786265.0,SP500+NDX
+ITW,Illinois Tool Works,US,Industrials,Industrials,77521231872.0,284200000.0,SP500
+ILMN,"Illumina, Inc.",US,Health Care,Health Care,35156267008.0,151200000.0,SP500
+INCY,Incyte,US,Health Care,Health Care,22980075520.0,203832492.0,SP500
+IR,Ingersoll Rand,US,Industrials,Industrials,31547226112.0,384019778.0,SP500
+PODD,Insulet Corporation,US,Health Care,Health Care,9653673984.0,69371043.0,SP500
+INTC,Intel,US,Information Technology,Information Technology,295088783360.0,5315000000.0,SP500+NDX
+IBKR,Interactive Brokers,US,Financials,Financials,132166959104.0,453103399.0,SP500
+ICE,Intercontinental Exchange,US,Financials,Financials,100438040576.0,558858412.0,SP500
+IFF,International Flavors & Fragrances,US,Materials,Materials,19327705088.0,250391293.0,SP500
+IP,International Paper,US,Materials,Materials,15432616960.0,529602540.0,SP500
+INTU,Intuit,US,Information Technology,Information Technology,72451440640.0,263469358.0,SP500+NDX
+ISRG,Intuitive Surgical,US,Health Care,Health Care,149209317376.0,346643718.0,SP500+NDX
+IVZ,Invesco,US,Financials,Financials,11946396672.0,439528938.0,SP500
+INVH,Invitation Homes,US,Real Estate,Real Estate,15574994944.0,576154556.0,SP500
+IQV,IQVIA,US,Health Care,Health Care,44983808000.0,164800000.0,SP500
+IRM,Iron Mountain,US,Real Estate,Real Estate,33571825664.0,297833786.0,SP500
+JBHT,J.B. Hunt,US,Industrials,Industrials,20833452032.0,93218722.0,SP500
+JBL,Jabil,US,Information Technology,Information Technology,29449973760.0,102641755.0,SP500
+JKHY,Jack Henry & Associates,US,Financials,Financials,10785331200.0,69618713.0,SP500
+J,Jacobs Solutions,US,Industrials,Industrials,16553240576.0,116000284.0,SP500
+JNJ,Johnson & Johnson,US,Health Care,Health Care,618895376384.0,2407310266.0,SP500
+JCI,Johnson Controls,US,Industrials,Industrials,83439771648.0,600199736.0,SP500
+JPM,JPMorgan Chase,US,Financials,Financials,810731044864.0,2655609509.0,SP500
+KDP,Keurig Dr Pepper,US,Consumer Staples,Consumer Staples,47125569536.0,1427615017.0,SP500+NDX
+KEY,KeyCorp,US,Financials,Financials,18743640064.0,1055979769.0,SP500
+KEYS,Keysight Technologies,US,Information Technology,Information Technology,50258026496.0,170360410.0,SP500
+KMB,Kimberly-Clark,US,Consumer Staples,Consumer Staples,60864319488.0,613675314.0,SP500+NDX
+KIM,Kimco Realty,US,Real Estate,Real Estate,16233457664.0,664488625.0,SP500
+KMI,Kinder Morgan,US,Energy,Energy,74338861056.0,2227715229.0,SP500
+KKR,KKR & Co.,US,Financials,Financials,82628501504.0,892139534.0,SP500
+KLAC,KLA Corporation,US,Information Technology,Information Technology,174909685760.0,1302962435.0,SP500+NDX
+KHC,Kraft Heinz,US,Consumer Staples,Consumer Staples,28494764032.0,1183828946.0,SP500
+KR,Kroger,US,Consumer Staples,Consumer Staples,39695192064.0,582895608.0,SP500
+LHX,L3Harris,US,Industrials,Industrials,50925899776.0,186200733.0,SP500
+LH,Labcorp,US,Health Care,Health Care,30953441280.0,81200000.0,SP500
+LRCX,Lam Research,US,Information Technology,Information Technology,215219650560.0,1249171000.0,SP500+NDX
+LVS,Las Vegas Sands,US,Consumer Discretionary,Consumer Discretionary,21454094336.0,600618523.0,SP500
+LDOS,Leidos,US,Industrials,Industrials,17081698304.0,121994697.0,SP500
+LEN,Lennar,US,Consumer Discretionary,Consumer Discretionary,14402481152.0,207876222.0,SP500
+LII,Lennox International,US,Industrials,Industrials,11379093504.0,34208431.0,SP500
+LLY,Lilly (Eli),US,Health Care,Health Care,1181778182144.0,890745031.0,SP500
+LIN,Linde plc,US,Materials,Materials,229137891328.0,459083779.0,SP500+NDX
+LYV,Live Nation Entertainment,US,Communication Services,Communication Services,44011614208.0,235696543.0,SP500
+LMT,Lockheed Martin,US,Industrials,Industrials,145271881728.0,231004640.0,SP500
+L,Loews Corporation,US,Financials,Financials,21316562944.0,202225230.0,SP500
+LOW,Lowe's,US,Consumer Discretionary,Consumer Discretionary,119340507136.0,561047916.0,SP500
+LULU,Lululemon Athletica,US,Consumer Discretionary,Consumer Discretionary,10647148544.0,102801615.0,SP500
+LITE,Lumentum,US,Information Technology,Information Technology,54904274944.0,90684914.0,SP500+NDX
+LYB,LyondellBasell,US,Materials,Materials,15331391488.0,323242496.0,SP500
+MTB,M&T Bank,US,Financials,Financials,27056037888.0,143434433.0,SP500
+MPC,Marathon Petroleum,US,Energy,Energy,103227654144.0,272282280.0,SP500
+MAR,Marriott International,US,Consumer Discretionary,Consumer Discretionary,102952837120.0,257504397.0,SP500+NDX
+MRSH,Marsh McLennan,US,Financials,Financials,100652122112.0,475514327.0,SP500
+MLM,Martin Marietta Materials,US,Materials,Materials,39174909952.0,71118485.0,SP500
+MRVL,Marvell Technology,US,Information Technology,Information Technology,139875368960.0,877510780.0,SP500+NDX
+MAS,Masco,US,Industrials,Industrials,14374792192.0,192769103.0,SP500
+MA,Mastercard,US,Financials,Financials,578112454656.0,864657109.0,SP500
+MKC,McCormick & Company,US,Consumer Staples,Consumer Staples,12573382656.0,254541615.0,SP500
+MCD,McDonald's,US,Consumer Discretionary,Consumer Discretionary,203654184960.0,705784744.0,SP500
+MCK,McKesson,US,Health Care,Health Care,126194130944.0,115456664.0,SP500
+MDT,Medtronic,US,Health Care,Health Care,113564213248.0,1226395350.0,SP500
+MRK,Merck & Co.,US,Health Care,Health Care,338700107776.0,2465245688.0,SP500
+META,Meta Platforms,US,Communication Services,Communication Services,1797369888768.0,2214472367.0,SP500+NDX
+MET,MetLife,US,Financials,Financials,57766395904.0,628442143.0,SP500
+MTD,Mettler Toledo,US,Health Care,Health Care,33024632832.0,19890405.0,SP500
+MGM,MGM Resorts,US,Consumer Discretionary,Consumer Discretionary,8043205632.0,253010547.0,SP500
+MCHP,Microchip Technology,US,Information Technology,Information Technology,35396304896.0,544223627.0,SP500
+MU,Micron Technology,US,Information Technology,Information Technology,768879427584.0,1130655076.0,SP500+NDX
+MSFT,Microsoft,US,Information Technology,Information Technology,3396072898560.0,7426194552.0,SP500+NDX
+MAA,Mid-America Apartment Communities,US,Real Estate,Real Estate,14081697792.0,115993211.0,SP500
+MRNA,Moderna,US,Health Care,Health Care,103182385152.0,404620975.0,SP500+NDX
+MDLZ,Mondelez International,US,Consumer Staples,Consumer Staples,79481987072.0,1265838379.0,SP500+NDX
+MPWR,Monolithic Power Systems,US,Information Technology,Information Technology,67469062144.0,48768000.0,SP500+NDX
+MNST,Monster Beverage,US,Consumer Staples,Consumer Staples,85836898304.0,1957511922.0,SP500+NDX
+MCO,Moody's Corporation,US,Financials,Financials,81796259840.0,172424082.0,SP500
+MS,Morgan Stanley,US,Financials,Financials,255510773760.0,1563043865.0,SP500
+MSI,Motorola Solutions,US,Information Technology,Information Technology,93511221248.0,165333940.0,SP500
+MSCI,MSCI,US,Financials,Financials,46340579328.0,71500000.0,SP500
+NDAQ,"Nasdaq, Inc.",US,Financials,Financials,63593181184.0,554962751.0,SP500
+NTAP,NetApp,US,Information Technology,Information Technology,39548776448.0,195447354.0,SP500
+NFLX,Netflix,US,Communication Services,Communication Services,255988367360.0,4106325903.0,SP500+NDX
+NEM,Newmont,US,Materials,Materials,110102519808.0,1039193185.0,SP500
+NWSA,News Corp (Class A),US,Communication Services,Communication Services,13986003968.0,357069784.0,SP500
+NWS,News Corp (Class B),US,Communication Services,Communication Services,15854731264.0,178382114.0,SP500
+NEE,NextEra Energy,US,Utilities,Utilities,172503433216.0,2097306049.0,SP500
+NKE,"Nike, Inc.",US,Consumer Discretionary,Consumer Discretionary,48267034624.0,1206998658.0,SP500
+NI,NiSource,US,Utilities,Utilities,20448274432.0,479668642.0,SP500
+NDSN,Nordson Corporation,US,Industrials,Industrials,17582907392.0,55435108.0,SP500
+NSC,Norfolk Southern,US,Industrials,Industrials,73970769920.0,224616686.0,SP500
+NTRS,Northern Trust,US,Financials,Financials,27736381440.0,181117806.0,SP500
+NOC,Northrop Grumman,US,Industrials,Industrials,83281043456.0,142064489.0,SP500
+NCLH,Norwegian Cruise Line Holdings,US,Consumer Discretionary,Consumer Discretionary,7835238912.0,459275445.0,SP500
+NRG,NRG Energy,US,Utilities,Utilities,22024931328.0,210021280.0,SP500
+NUE,Nucor,US,Materials,Materials,61627957248.0,224944177.0,SP500
+NVDA,Nvidia,US,Information Technology,Information Technology,3236400201728.0,24000000000.0,SP500+NDX
+NVR,"NVR, Inc.",US,Consumer Discretionary,Consumer Discretionary,12337335296.0,2645788.0,SP500
+NXPI,NXP Semiconductors,US,Information Technology,Information Technology,65982431232.0,252052988.0,SP500+NDX
+ORLY,O'Reilly Automotive,US,Consumer Discretionary,Consumer Discretionary,71117660160.0,802048733.0,SP500+NDX
+OXY,Occidental Petroleum,US,Energy,Energy,53124407296.0,999894745.0,SP500
+OKTA,"Okta, Inc.",US,Information Technology,Information Technology,43560972288.0,167333173.0,SP500
+ODFL,Old Dominion,US,Industrials,Industrials,34738327552.0,206039886.0,SP500
+OMC,Omnicom Group,US,Communication Services,Communication Services,24507158528.0,272847468.0,SP500
+ON,ON Semiconductor,US,Information Technology,Information Technology,25482561536.0,389284489.0,SP500
+OKE,Oneok,US,Energy,Energy,58619281408.0,630450437.0,SP500
+ORCL,Oracle Corporation,US,Information Technology,Information Technology,348604203008.0,3139447000.0,SP500
+OTIS,Otis Worldwide,US,Industrials,Industrials,26170040320.0,380710513.0,SP500
+PCAR,Paccar,US,Industrials,Industrials,55304122368.0,526505329.0,SP500+NDX
+PKG,Packaging Corporation of America,US,Materials,Materials,20047190016.0,89094661.0,SP500
+PLTR,Palantir Technologies,US,Information Technology,Information Technology,507295596544.0,2306705341.0,SP500+NDX
+PANW,Palo Alto Networks,US,Information Technology,Information Technology,422133563392.0,821000000.0,SP500+NDX
+PH,Parker Hannifin,US,Industrials,Industrials,117375942656.0,126096795.0,SP500
+PAYX,Paychex,US,Industrials,Industrials,40539054080.0,355980473.0,SP500+NDX
+PYPL,PayPal,US,Financials,Financials,45254262784.0,830658298.0,SP500+NDX
+PNR,Pentair,US,Industrials,Industrials,10216303616.0,159654682.0,SP500
+PEP,PepsiCo,US,Consumer Staples,Consumer Staples,189775314944.0,1362741092.0,SP500+NDX
+PFE,Pfizer,US,Health Care,Health Care,150533144576.0,5699853733.0,SP500
+PCG,PG&E Corporation,US,Utilities,Utilities,31913205760.0,2202429703.0,SP500
+PM,Philip Morris International,US,Consumer Staples,Consumer Staples,286402969600.0,1558655629.0,SP500
+PSX,Phillips 66,US,Energy,Energy,101528035328.0,390072362.0,SP500
+PNW,Pinnacle West Capital,US,Utilities,Utilities,11908018176.0,121201207.0,SP500
+PNC,PNC Financial Services,US,Financials,Financials,79216730112.0,396778009.0,SP500
+PPG,PPG Industries,US,Materials,Materials,25125165056.0,220900000.0,SP500
+PPL,PPL Corporation,US,Utilities,Utilities,24562163712.0,752747825.0,SP500
+PFG,Principal Financial Group,US,Financials,Financials,20676972544.0,212376467.0,SP500
+PG,Procter & Gamble,US,Consumer Staples,Consumer Staples,400118906880.0,2317783143.0,SP500
+PGR,Progressive Corporation,US,Financials,Financials,132882898944.0,577300000.0,SP500
+PLD,Prologis,US,Real Estate,Real Estate,124295118848.0,950513000.0,SP500
+PRU,Prudential Financial,US,Financials,Financials,37839761408.0,343000000.0,SP500
+PTC,PTC Inc.,US,Information Technology,Information Technology,21493323776.0,109025686.0,SP500
+PEG,Public Service Enterprise Group,US,Utilities,Utilities,36690735104.0,498515417.0,SP500
+PSA,Public Storage,US,Real Estate,Real Estate,59147165696.0,186843449.0,SP500
+PHM,PulteGroup,US,Consumer Discretionary,Consumer Discretionary,19966048256.0,184086754.0,SP500
+Q,Qnity Electronics,US,Information Technology,Information Technology,22047803392.0,209043355.0,SP500
+QCOM,Qualcomm,US,Information Technology,Information Technology,169359605760.0,1070000000.0,SP500+NDX
+PWR,Quanta Services,US,Industrials,Industrials,99341443072.0,150677145.0,SP500
+DGX,Quest Diagnostics,US,Health Care,Health Care,30099015680.0,110019073.0,SP500
+RL,Ralph Lauren Corporation,US,Consumer Discretionary,Consumer Discretionary,21760065536.0,37220433.0,SP500
+RJF,Raymond James Financial,US,Financials,Financials,28671135744.0,191128182.0,SP500
+RDDT,Reddit,US,Communication Services,Communication Services,20249739264.0,146942127.0,SP500
+O,Realty Income,US,Real Estate,Real Estate,55008194560.0,950997048.0,SP500
+REG,Regency Centers,US,Real Estate,Real Estate,13442659328.0,183125078.0,SP500
+REGN,Regeneron Pharmaceuticals,US,Health Care,Health Care,106213015552.0,101630713.0,SP500+NDX
+RF,Regions Financial Corporation,US,Financials,Financials,20406290432.0,848847340.0,SP500
+RSG,Republic Services,US,Industrials,Industrials,76175147008.0,304639653.0,SP500
+RMD,ResMed,US,Health Care,Health Care,33397614592.0,140657071.0,SP500
+RVTY,Revvity,US,Health Care,Health Care,17450254336.0,111638757.0,SP500
+HOOD,Robinhood Markets,US,Financials,Financials,62998368256.0,793425151.0,SP500
+RKT,Rocket Companies,US,Financials,Financials,40808951808.0,1913456820.0,SP500
+ROK,Rockwell Automation,US,Industrials,Industrials,42884907008.0,109758673.0,SP500
+ROIV,Roivant Sciences,US,Health Care,Health Care,30975002624.0,724561460.0,SP500
+ROL,"Rollins, Inc.",US,Industrials,Industrials,18309134336.0,478045280.0,SP500
+ROP,Roper Technologies,US,Information Technology,Information Technology,44800118784.0,99036429.0,SP500+NDX
+ROST,Ross Stores,US,Consumer Discretionary,Consumer Discretionary,62173999104.0,318041833.0,SP500+NDX
+RCL,Royal Caribbean Group,US,Consumer Discretionary,Consumer Discretionary,79454912512.0,267470925.0,SP500
+RTX,RTX Corporation,US,Industrials,Industrials,280224825344.0,1349440548.0,SP500
+SPGI,S&P Global,US,Financials,Financials,135313727488.0,289900000.0,SP500
+CRM,Salesforce,US,Information Technology,Information Technology,121413877760.0,796000000.0,SP500
+SNDK,Sandisk,US,Information Technology,Information Technology,95356633088.0,1138314920.0,SP500+NDX
+SBAC,SBA Communications,US,Real Estate,Real Estate,19154182144.0,104427989.0,SP500
+SLB,Schlumberger,US,Energy,Energy,68856782848.0,1476029613.0,SP500
+STX,Seagate Technology,US,Information Technology,Information Technology,137720594432.0,229561109.0,SP500+NDX
+SRE,Sempra,US,Utilities,Utilities,50066317312.0,654119591.0,SP500
+NOW,ServiceNow,US,Information Technology,Information Technology,84725161984.0,1037917000.0,SP500
+SN,SharkNinja,US,Consumer Discretionary,Consumer Discretionary,33777897472.0,140911501.0,SP500
+SHW,Sherwin-Williams,US,Materials,Materials,80456073216.0,241588072.0,SP500
+SPG,Simon Property Group,US,Real Estate,Real Estate,82671861760.0,322462211.0,SP500
+SKYD,Skydance,US,Communication Services,Communication Services,40505106432.0,5012722281.0,SP500
+SWKS,Skyworks Solutions,US,Information Technology,Information Technology,17968728064.0,234854620.0,SP500
+SJM,J.M. Smucker Company (The),US,Consumer Staples,Consumer Staples,13740040192.0,106951351.0,SP500
+SW,Smurfit Westrock,US,Materials,Materials,19633045504.0,524526976.0,SP500
+SNA,Snap-on,US,Industrials,Industrials,17724858368.0,51581233.0,SP500
+SOLV,Solventum,US,Health Care,Health Care,15015691264.0,169956897.0,SP500
+SO,Southern Company,US,Utilities,Utilities,107845492736.0,1164261029.0,SP500
+LUV,Southwest Airlines,US,Industrials,Industrials,20607363072.0,489602380.0,SP500
+SWK,Stanley Black & Decker,US,Industrials,Industrials,14408664064.0,148696226.0,SP500
+SBUX,Starbucks,US,Consumer Discretionary,Consumer Discretionary,120519966720.0,1140100000.0,SP500+NDX
+STT,State Street Corporation,US,Financials,Financials,41780305920.0,272078043.0,SP500
+STLD,Steel Dynamics,US,Materials,Materials,31609257984.0,142217487.0,SP500
+STE,Steris,US,Health Care,Health Care,23848513536.0,97107020.0,SP500
+SYK,Stryker Corporation,US,Health Care,Health Care,110251917312.0,380691004.0,SP500
+SMCI,Supermicro,US,Information Technology,Information Technology,16909181952.0,659227367.0,SP500
+SYF,Synchrony Financial,US,Financials,Financials,19229249536.0,311404854.0,SP500
+SNPS,Synopsys,US,Information Technology,Information Technology,77118324736.0,190288762.0,SP500+NDX
+SYY,Sysco,US,Consumer Staples,Consumer Staples,38175596544.0,492270756.0,SP500
+TMUS,T-Mobile US,US,Communication Services,Communication Services,178821103616.0,1059272571.0,SP500+NDX
+TROW,T. Rowe Price,US,Financials,Financials,19608920064.0,213325929.0,SP500
+TTWO,Take-Two Interactive,US,Communication Services,Communication Services,38350684160.0,187213488.0,SP500+NDX
+TPR,"Tapestry, Inc.",US,Consumer Discretionary,Consumer Discretionary,25969653760.0,196516496.0,SP500
+TRGP,Targa Resources,US,Energy,Energy,66764918784.0,214464414.0,SP500
+TGT,Target Corporation,US,Consumer Staples,Consumer Staples,71057874944.0,452742139.0,SP500
+TEL,TE Connectivity,US,Information Technology,Information Technology,60521336832.0,286695097.0,SP500
+TDY,Teledyne Technologies,US,Information Technology,Information Technology,30080653312.0,46036417.0,SP500
+TER,Teradyne,US,Information Technology,Information Technology,33605853184.0,156124751.0,SP500+NDX
+TSLA,"Tesla, Inc.",US,Consumer Discretionary,Consumer Discretionary,1541536088064.0,3952757946.0,SP500+NDX
+TXN,Texas Instruments,US,Information Technology,Information Technology,259163521024.0,913770316.0,SP500+NDX
+TPL,Texas Pacific Land Corporation,US,Energy,Energy,18980452352.0,68974683.0,SP500
+TXT,Textron,US,Industrials,Industrials,13494403072.0,169399979.0,SP500
+TMO,Thermo Fisher Scientific,US,Health Care,Health Care,266904813568.0,370515868.0,SP500
+TJX,TJX Companies,US,Consumer Discretionary,Consumer Discretionary,151451287552.0,1094143141.0,SP500
+TKO,TKO Group Holdings,US,Communication Services,Communication Services,41514377216.0,72440231.0,SP500
+TSCO,Tractor Supply,US,Consumer Discretionary,Consumer Discretionary,18264166400.0,518573690.0,SP500
+TT,Trane Technologies,US,Industrials,Industrials,83274350592.0,218895337.0,SP500
+TDG,TransDigm Group,US,Industrials,Industrials,68967161856.0,54589836.0,SP500
+TRV,Travelers Companies (The),US,Financials,Financials,78510841856.0,204946347.0,SP500
+TRMB,Trimble Inc.,US,Information Technology,Information Technology,13108115456.0,229243001.0,SP500
+TFC,Truist Financial,US,Financials,Financials,50048876544.0,1198488412.0,SP500
+TWLO,Twilio,US,Information Technology,Information Technology,26982520832.0,154734032.0,SP500
+TYL,Tyler Technologies,US,Information Technology,Information Technology,16528829440.0,39759524.0,SP500
+TSN,Tyson Foods,US,Consumer Staples,Consumer Staples,22166302720.0,275260537.0,SP500
+USB,U.S. Bancorp,US,Financials,Financials,80481484800.0,1558208825.0,SP500
+UBER,Uber,US,Industrials,Industrials,119185588224.0,2041898070.0,SP500
+UDR,"UDR, Inc.",US,Real Estate,Real Estate,13543111680.0,316888770.0,SP500
+ULTA,Ulta Beauty,US,Consumer Discretionary,Consumer Discretionary,24500602880.0,41986162.0,SP500
+UNP,Union Pacific Corporation,US,Industrials,Industrials,171601690624.0,594250416.0,SP500
+UAL,United Airlines Holdings,US,Industrials,Industrials,34214625280.0,324894375.0,SP500
+UPS,United Parcel Service,US,Industrials,Industrials,97110081536.0,751657335.0,SP500
+URI,United Rentals,US,Industrials,Industrials,67502702592.0,61916588.0,SP500
+UNH,UnitedHealth Group,US,Health Care,Health Care,313697501184.0,896022611.0,SP500
+UHS,Universal Health Services,US,Health Care,Health Care,11239857152.0,50403612.0,SP500
+VLO,Valero Energy,US,Energy,Energy,105571688448.0,278884400.0,SP500
+VEEV,Veeva Systems,US,Health Care,Health Care,45460639744.0,163769007.0,SP500
+VTR,Ventas,US,Real Estate,Real Estate,47271219200.0,528820000.0,SP500
+VLTO,Veralto,US,Industrials,Industrials,28194725888.0,243141824.0,SP500
+VRSN,Verisign,US,Information Technology,Information Technology,31393206272.0,89700000.0,SP500
+VRSK,Verisk Analytics,US,Industrials,Industrials,27387867136.0,128286417.0,SP500
+VZ,Verizon,US,Communication Services,Communication Services,212037648384.0,4144598336.0,SP500
+VRTX,Vertex Pharmaceuticals,US,Health Care,Health Care,129940602880.0,253537674.0,SP500+NDX
+VRT,Vertiv,US,Industrials,Industrials,67820691456.0,385060421.0,SP500
+VTRS,Viatris,US,Health Care,Health Care,21839962112.0,1146454729.0,SP500
+VICI,Vici Properties,US,Real Estate,Real Estate,25578217472.0,1101085584.0,SP500
+V,Visa Inc.,US,Financials,Financials,809553231872.0,1722972355.0,SP500
+VST,Vistra Corp.,US,Utilities,Utilities,47067254784.0,339394683.0,SP500
+VMRK,Vivmark Residential,US,Real Estate,Real Estate,51198689280.0,774798545.0,SP500
+VMC,Vulcan Materials Company,US,Materials,Materials,35906916352.0,128344422.0,SP500
+VYLR,Vylor,US,Consumer Staples,Consumer Staples,43508154368.0,667303030.0,SP500
+WRB,W. R. Berkley Corporation,US,Financials,Financials,27715076096.0,371515776.0,SP500
+GWW,W. W. Grainger,US,Industrials,Industrials,65280921600.0,46814148.0,SP500
+WAB,Wabtec,US,Industrials,Industrials,47348801536.0,167802384.0,SP500
+WMT,Walmart,US,Consumer Staples,Consumer Staples,975634694144.0,7918469898.0,SP500+NDX
+DIS,Walt Disney Company (The),US,Communication Services,Communication Services,227372908544.0,1708029668.0,SP500
+WM,Waste Management,US,Industrials,Industrials,95515885568.0,397634916.0,SP500
+WAT,Waters Corporation,US,Health Care,Health Care,46907801600.0,98285634.0,SP500
+WEC,WEC Energy Group,US,Utilities,Utilities,38163107840.0,328992329.0,SP500
+WFC,Wells Fargo,US,Financials,Financials,234324426752.0,3001850317.0,SP500
+WELL,Welltower,US,Real Estate,Real Estate,188545073152.0,733609863.0,SP500
+WST,West Pharmaceutical Services,US,Health Care,Health Care,26180708352.0,69661036.0,SP500
+WDC,Western Digital,US,Information Technology,Information Technology,129534558208.0,374323269.0,SP500+NDX
+WY,Weyerhaeuser,US,Real Estate,Real Estate,13420008448.0,720344000.0,SP500
+WSM,"Williams-Sonoma, Inc.",US,Consumer Discretionary,Consumer Discretionary,19833526272.0,117067205.0,SP500
+WMB,Williams Companies,US,Energy,Energy,90827210752.0,1250202516.0,SP500
+WTW,Willis Towers Watson,US,Financials,Financials,32397408256.0,92216232.0,SP500
+WDAY,"Workday, Inc.",US,Information Technology,Information Technology,39850721280.0,194000000.0,SP500+NDX
+WYNN,Wynn Resorts,US,Consumer Discretionary,Consumer Discretionary,8059530752.0,102551611.0,SP500
+XEL,Xcel Energy,US,Utilities,Utilities,50425655296.0,641874448.0,SP500+NDX
+XYL,Xylem Inc.,US,Industrials,Industrials,21853292544.0,229334592.0,SP500
+YUM,Yum! Brands,US,Consumer Discretionary,Consumer Discretionary,43935404032.0,268258657.0,SP500
+ZBRA,Zebra Technologies,US,Information Technology,Information Technology,15223373824.0,47087454.0,SP500
+ZBH,Zimmer Biomet,US,Health Care,Health Care,19517753344.0,189253888.0,SP500
+ZTS,Zoetis,US,Health Care,Health Care,33374810112.0,406316147.0,SP500
+ANT,Anthropic,US,,Information Technology,1934153220096.0,7730103996.0,NDX
+ARM,Arm Holdings,US,,Information Technology,183569203200.0,1070000000.0,NDX
+ASML,ASML Holding,US,,Information Technology,521967403008.0,385417742.0,NDX
+ALAB,Astera Labs,US,,Information Technology,33739931648.0,174782075.0,NDX
+CCEP,Coca-Cola Europacific Partners,US,,Consumer Staples,50019516416.0,437922562.0,NDX
+FER,Ferrovial,US,,Industrials,43302780928.0,717052155.0,NDX
+MDLN,Medline Inc.,US,,Health Care,51454828544.0,898277583.0,NDX
+MELI,Mercado Libre,US,,Consumer Discretionary,74972962816.0,50696802.0,NDX
+MSTR,MicroStrategy,US,,Information Technology,28236273664.0,420863238.0,NDX
+NBIS,Nebius Group,US,,Communication Services,25172033536.0,259597352.0,NDX
+PDD,PDD Holdings,US,,Consumer Discretionary,123095334912.0,1423396462.0,NDX
+RKLB,Rocket Lab,US,,Industrials,34960904192.0,632020915.0,NDX
+SHOP,Shopify,US,,Information Technology,221423304704.0,1208456928.0,NDX
+SPCX,SpaceX,US,,Industrials,2068939276288.0,8246541218.0,NDX
+TRI,Thomson Reuters,US,,Industrials,43844366336.0,433458865.0,NDX
